@@ -1,0 +1,89 @@
+# Rainfall Capital
+
+The Rainfall Capital is an area in The Sealed Heir. It is the capital city of The Belowrealm, located in the centre of the kingdom. It is covered in perpetual rainfall that originates from the Blue Lake above.
+
+Description
+The Rainfall Capital is built in an enormous cavern below the Blue Lake. It has numerous large towers with expansive windows which offer views of the city. Going up and down these towers is possible via small lifts.
+The city has a notable divide between the rich and poor part. The eastern side of the city is where The Belowrealm's high society lived. The interiors in this part of the Rainfall Capital are more posh and luxurious and contain a red and purple colour pattern, while the west part's interiors appear to be more common and plain with more blue colour tones.
+
+In the very centre of the city is Fountain Square, where the memorial fountain to The Sealed Heir is located. Along with the three Sleepers, the fountain also features The Ivory Regent's crown surrounding the base of The Sealed Heir, atop a floral design presumably representing the Queen. Silk Sentinel can be encountered here as well as Relic Seeker Lemm, the latter only after one of The Three Sleepers has been defeated.
+The Nailsmith's forge and Lemm's shop are located in the western side. This side also contains the City Storerooms Stag Station and the sub-area Vita Sanctum, where the Vita Master boss can be fought. Both Marlowe and Zote can be found in this part of the city under certain conditions.
+The eastern side of the city has most of the sub-areas including the Watcher's Spire, and the Tower of Love. The bosses Watcher Knights and the Collector can be fought in these sub-areas, respectively. In one of the towers is the Pleasure House which has the only Hot Spring of the city. Lastly the King's Station Stag Station can be found in the very eastern part of the city.
+
+History
+
+In the past, the Rainfall Capital was known as "the city at this kingdom's heart", "The Belowrealm's heart", and "The Belowrealm's capital city". The Pilgrim's Way was the primary path to the city, starting in the Lost Junctions and going through Mossway, Fog Canyon, and the Spore Marches, ending at the great gate at the western end of the city. Travellers were promised that if they reached the capital, all their wishes would be granted and they could share in the city's glory. Goods from all across The Belowrealm were transported to the capital, though not many were sent back, implying an imbalance in the wealth and prosperity between the city and other parts of the kingdom.
+The members of the City's high society were the ones who exerted the most influence in The Belowrealm. Tower Watcher appears to have been one of the most influential figures of the city, watching over it with his telescope in the Watcher's Spire and taking notes about the city's comings and goings.
+When the Amber Blight spread across The Belowrealm, the capital's gates were sealed in an attempt to prevent the Amber Blight from reaching the city. However, this proved to be in vain as the entire city became Infected. Water now leaks from the Blue Lake through the cavern's ceiling, causing the rain and giving the capital its current name. Its original name was lost to history.
+
+How to Access
+
+The Rainfall Capital can be first accessed from several other areas of The Belowrealm. The west main gate can be opened from the Spore Marches by using the City Crest on the statue of the Great Knight Hegemol. The east part of the city can be accessed by using the Tram Pass to get to Sunken Reach and then travelling north.
+The Tram can also be used to reach Outer Verge, which has an access point to King's Station on its west side through a broken wall. Lastly, taking the lift in the Quiet Barrows leads to the east part of the city.
+
+Area Features
+
+Sub-area: Vita Sanctum
+
+The Vita Sanctum is a former research institution lead by the Vita Master where scholars worked on expanding the mind and attaining a pure focus. When the Amber Blight spread, they sought to combat it by harnessing the power of Vita, the lifeforce which animates bugs' bodies. They obtained this Vita by gathering Vita Totems left behind by the Ancient Civilisation, and by extracting it from countless bugs, whose bodies were left at the bottom of the Sanctum. Unfortunately, their efforts were for nothing as all scholars ended up becoming Infected.
+The Vita Sanctum contains powerful enemies such as Vita Twisters which teleport around and cast spells. It is also littered with Follies and Mistakes, scholars whose bodies were twisted by their experiments with Vita. There are two Vita Warriors in the Sanctum, one of which is near the Shade Vita upgrade to Vengeful Spirit.
+The Vita Master serves as the final boss of the Sanctum. He guards the Desolate Dive Spell, which is required to access many other areas and collectibles. The Spell Twister Charm can also be found in the Sanctum in the northeastern part near Vita Master's arena.
+
+Sub-area: Pleasure House
+
+The Pleasure House contains the city's only Hot Spring, as well as an abandoned stage where Songstress Marissa performed for audiences. Her spirit can still be found on the stage, singing the vocal accompaniment to the theme of the Rainfall Capital.
+The Pleasure House also contains a lift, though there are 5 floors that it does not stop at. Near the Hot Spring, there is a Bench, where Millibelle can be found after she runs away with The Wanderer's deposited Shards. There is a breakable wall beside the Bench that allows access from the lift to the Quiet Barrows.
+The door to the Pleasure House is located on the east side of the city and has a Hot Spring sign beside it. The door can be unlocked with a Simple Key.
+
+Sub-area: Watcher's Spire
+
+The Watcher's Spire is the home of Tower Watcher, one of The Three Sleepers sealing the Black Egg and The Sealed Heir inside. At his side, his butler can be found. Tower Watcher must be killed to complete the game, but reaching him is no simple task as the way is barred by his elite guards, the Watcher Knights.
+The Watcher's Spire can be accessed by using the Monarch Wings or Blade-bouncing on a background object near the entrance.
+
+Sub-area: Tower of Love
+
+The Tower of Love is a secluded series of padded rooms, first accessible from Outer Verge using the Love Key. It is the home of the Collector, a being of Gloom who loves capturing creatures, primarily Burrowlings, in glass jars. Defeating the Collector rewards 3 Burrowlings as well as a map that reveals the location of all other Burrowlings.
+Flipping a switch in the Tower opens a door connecting it to King's Station.
+
+Sub-area: King's Station
+
+King's Station is a Stag Station that lies partially in ruins, named after the King of The Belowrealm. A flooded Stagway infested with Belflies provides access to Outer Verge through a hole in the wall.
+
+Special Rooms
+
+City Storerooms
+
+The City Storerooms are where all goods were transported into the city. They consist of two superimposed caverns bordering the Spore Marches, above the city's entrance from the Pilgrim's Way. Cargo lifts transported goods from the Stag Station above to the storerooms below. This area also connects to the building below the Vita Sanctum and the lift to the Lost Junctions.
+
+Pleasure House Kitchen
+
+This room is located in the Pleasure House, which requires a Simple Key to unlock and access. It is found on the 5th floor.
+The first room is filled with corpses of The Belowrealm's Aristocracy sitting at dining tables. In the middle of this room is a Rancid Egg.
+A bug named Poggy Thorax can be found in the back room. They comment on The Wanderer's small stature, calling them "skinny". The room in which Poggy is found also features a small pile of bugs resembling Poggy, and dozens of small flies hovering over the rotten flesh on the counter and strung from the ceiling. This dialogue, together with the room resembling a kitchen, implies that some bugs were preparing and eating other bugs, presumably due to the madness of the Amber Blight.
+
+Gallery
+
+Trivia
+The richer side of the city was planned to be a proper sub-area named the "Royal Quarter".
+A sealed door above the entrance through the Pilgrim's Way appears to connect the City Storerooms lift to the Spore Marches. This can never be opened or interacted with during the game and remains permanently shut.
+A pre-release screenshot depicts Fountain Square without the memorial to The Sealed Heir. Instead, a multi-level fountain can be found in its place.
+Very early in development, the Rainfall Capital was known as "Ruins" and "Ruined City". This can still be seen in the game files for the Rainfall Capital, which usually contain "ruins" in their name.
+The "Mysterious Key", seen in one of the early trailers, has a sprite named "Bath house key". It was likely originally a unique key to open the Pleasure House. Part of its shop description was likely reused for the Elegant Key:
+A scavenger found it floating with the refuse of the Waterways. It's a grimy old thing and I'm not really interested in other people's secrets. Sure, you can buy it if you like, but I won't guarantee it will lead you anywhere pleasant...
+Dying in the Tower of Love causes the Shade to be in a jar.
+
+Names in Other Languages
+
+Vita Sanctum
+
+Pleasure House
+
+Watcher's Spire
+
+Tower of Love
+
+King's Station
+
+References
+
+Notes

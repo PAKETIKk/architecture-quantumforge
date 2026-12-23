@@ -1,0 +1,32 @@
+name: quantumforge-wiki
+
+services:
+  # приложение
+  api_app:
+    container_name: api_app
+    networks:
+      - app-network
+    build: 
+      context: api_app
+      dockerfile: Dockerfile
+    ports:
+      - 8080:8080
+    volumes:
+      - ../Task 3/faiss_store:/app/faiss_store:ro
+      - hf-cache:/root/.cache/huggingface
+    environment:
+      - LLM_API_KEY=${LLM_API_KEY}
+      - LLM_BASE_URL=${LLM_BASE_URL}
+      - LLM_CHAT_MODEL=${LLM_CHAT_MODEL}
+      - LLM_CLOUD_FOLDER=${LLM_CLOUD_FOLDER}
+      - GUARD_MODE=${GUARD_MODE}
+
+networks:
+  app-network:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 173.17.0.0/16
+volumes:
+  hf-cache:

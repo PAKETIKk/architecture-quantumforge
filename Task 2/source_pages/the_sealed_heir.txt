@@ -1,0 +1,89 @@
+Title: The Hollow Knight
+Original Fandom reference: https://hollowknight.fandom.com/wiki/The_Hollow_Knight
+Retrieved from: https://hollowknight.wiki/w/The_Hollow_Knight
+---
+
+The Hollow Knight is a main boss in Hollow Knight. They are the final boss of the endings The Hollow Knight and Sealed Siblings. They are central to the Knight's journey and the story of Hallownest. The Pure Vessel is their stronger, uninfected form.
+
+Background
+The Hollow Knight is the Vessel chosen by the Pale King to seal away the Radiance and save Hallownest from the Infection. Like their siblings, they are the child of the King and Queen of Hallownest, birthed in the Abyss to be infused with the power of the Void. As such, they are genderless. This birth condition was also supposed to leave them without a mind, will, and voice, to prevent the Radiance from influencing them. However, their purity was misjudged, tarnished by an idea instilled, possibly a bond with the Pale King who raised them and whom the Hollow Knight was very close to.
+
+Regardless of their impurity, the Hollow Knight was trained and raised, eventually becoming a fully grown Vessel. The Radiance was sealed within them, and they were chained within the Temple of the Black Egg where they were expected to contain the Infection for eternity. However, because of the aforementioned impurities, the Radiance could still exert influence. It ultimately resulted in the resurgence of the Infection and the Kingdom falling into ruin.
+Over time, the Hollow Knight disappeared from the fallen Kingdom's memory. Only the Memorial in the middle of the City of Tears testifies of their sacrifice to save Hallownest.
+
+After some time, the Radiance's power broke out of the Hollow Knight, cracking their shell and fully Infecting them. This event was the catalyst that brought the Knight back to Hallownest. The Knight can free and fight the Hollow Knight after killing the three Dreamers who sealed the Black Egg's entrance.
+
+In-game Events
+
+The fate of the Hollow Knight is linked to the end of the Knight's journey. By killing the Hollow Knight, the Knight takes their place in sealing the Radiance. By instead using the Awoken Dream Nail on them with the help of Hornet, the Knight can defeat the Radiance. At the end of this fight, the Hollow Knight's Shade appears and opens up a weak point on her head, allowing the Knight to land the finishing blows. The two siblings then return to the Void together.
+
+The Hollow Knight is also inherently part of the Godseeker's ritual. She seeks to attune the Radiance to Godhome through the Hollow Knight. In doing so, she summons the Pure Vessel instead, their uninfected form. Once the Knight defeats the Pure Vessel in the Pantheon of the Knight, the Radiance reaches Godhome.
+
+After the Knight defeats Absolute Radiance at the peak of the Pantheon of Hallownest, the Infection vanishes from Hallownest. The Hollow Knight can then be seen walking out of the Black Egg, freed from the Infection. They are met outside by a startled Hornet.
+
+Behaviour and Tactics
+
+The Hollow Knight emits a roar at the beginning of the fight, and at the start of each Phase of the fight.
+
+Phase 1
+These are the base attacks that the Hollow Knight starts with. They are expanded on in the next 2 Phases.
+
+Triple Slash: The Hollow Knight swings their nail 3 times. Each swing of their nail moves the Hollow Knight forward, covering about 25% of the arena in total. The swings are so wide that they can damage the Knight even if they are behind the Hollow Knight.
+Lunge: The Hollow Knight lunges along the ground with their nail pointed towards the Knight. This lunge covers about 50% of the arena.
+Parry: The Hollow Knight takes up a defensive stance with their nail. If the Knight damages them after their nail shines, they take no damage from the hit and instead respond with a riposte. The riposte has a huge arc and sizeable range because the Hollow Knight slides forward rapidly when they swing. The parry lasts 0.75 seconds.
+
+Phase 2
+After reaching 750 HP, the Hollow Knight gains these attacks in addition to the attacks of Phase 1. The Hollow Knight attacks and moves more frequently.
+
+Diving Flame Pillar: The Hollow Knight either jumps or teleports into the air and then slams straight down with their nail, causing columns of Infected fire to shoot up from the ground. No matter which method they choose, the Hollow Knight attempts to slam down where the Knight was at the beginning of the attack. This attack deals two Masks of damage.
+Barrage: The Hollow Knight launches multiple blobs of Infection towards the Knight from beneath their cloak. The blobs are fired in arcs at multiple angles, starting low and working up. This attack covers about 75% of the arena. The Hollow Knight launches 9 or 10 blobs in total. This attack does not track the Knight; the blobs always follow the same arcs.
+
+Phase 3
+After reaching 400 HP, the Hollow Knight gains these attacks in addition to the attacks from the previous Phases. However, they lose the Lunge and Triple Slash attacks (except for immediately after teleporting). The Hollow Knight attacks and moves less frequently and cannot be staggered after this Phase starts.
+
+Outbreak: The Hollow Knight hovers in the air and shoots blobs of Infection everywhere. The Hollow Knight is always in the centre of the arena for this attack. They remain in the air for about 6.5 seconds. The blobs travel along three primary paths: an arc going left, an arc going right, and a third going down. Blobs burst from the Hollow Knight for 5-6 seconds.
+Bouncing Balloon: The Hollow Knight floats around the arena and bounces up and down 2-5 times. This attack tracks the Knight's position and always aims for the Knight, specifically during the slam.
+Self Stab: The Hollow Knight stands in place and stabs their nail through their chest multiple times. During this move, all damage dealt to the Hollow Knight is reduced to 1, regardless of Nail level.
+
+Phase 4
+After reaching 0 HP, the Hollow Knight heals for 250 HP only if the fight is continued. Depending on the Knight's progress, the fight is interrupted by Hornet, allowing the Knight to access their mind with the Dream Nail and fight the Radiance, otherwise, the fight continues as normal.
+During the fourth Phase of the battle, the Hollow Knight loses all other attacks except the Bouncing Balloon and Self Stab attacks and gains one new attack.
+
+Deterioration: The Hollow Knight attempts to swing their nail once and then falls to their knees. Essentially, the Hollow Knight is attempting a Triple Slash attack but as soon as the first slash happens, they fall over without moving forward at all.
+
+Upon breaking the seals on the Temple of the Black Egg by destroying the three Dreamers, the Knight is allowed entrance in order to fight this boss. To begin the fight, the Knight must break the four chains holding the Hollow Knight.
+The Hollow Knight fight has 4 Phases. Each Phase is marked by the Hollow Knight standing still, turning their head skyward and roaring. This roar stuns the Knight. The fight changes with each Phase.
+In Phase 1, the Hollow Knight has three attacks: Triple Slash, Lunge, and Parry. The attacks come regularly. The Hollow Knight back dashes, teleports, and leaps around the arena between attacks.
+In Phase 2 of the fight, the Hollow Knight gains two more attacks (Barrage and Diving Flame Pillar) and the Hollow Knight moves and attacks with greater frequency.
+In Phase 3, the Hollow Knight begins stabbing themself. The Hollow Knight gains two more attacks (Outbreak and Bouncing Balloon) but they also slow down: rarely leaping or teleporting and their attacks come less often.
+In Phase 4, the Hollow Knight can barely move. They can no longer teleport or leap and can hardly swing their nail. Only three attacks are used in the phase: the Bouncing Balloon, Self Stab, and Deterioration.
+The main weakness of the Hollow Knight is that they are vulnerable to attacks from above. During a Lunge or Triple Slash, jump above their head and Nail-bounce a few times while they finish the attack. If they parry your attack, shadow dash through their riposte.
+There are safe zones amongst the blobs during the Barrage and Outbreak attacks so pay attention and move into safe zones. Dashing can often overshoot a safe zone, so walking is usually the safer option.
+During the Bouncing Balloon attack, the Hollow Knight attempts to home in on the Knight. They have trouble tracking if the Knight constantly changes direction. Dodge the first slam, then dash under them when they rise for a new slam, then reverse again after they come down and repeat.
+During the Diving Flame Pillar attack, the pillars briefly charge on the floor before erupting, showing where it is safe to stand. When the Hollow Knight jumps and readies their nail, start looking for a safe zone immediately after dodging the downward strike.
+The Hollow Knight's teleport usually positions them far away from the Knight, so using Vengeful Spirit/Shade Soul during this time is useful to get hits in before they charge another attack. Moving too far from the Hollow Knight makes it more likely they will teleport close to the Knight, so be careful when running away to heal.
+Depending on the Knight's progress, one of two endings plays out after the fight. After the ending, the Knight respawns at the Bench inside the Temple of the Black Egg. The Hollow Knight can be Dream Nailed at the start of Phase 4 if the Knight has Void Heart, initiating the fight with the Radiance.
+
+Location
+The Hollow Knight is located in the Temple of the Black Egg which can be opened after all three Dreamers have been killed.
+
+Gallery
+
+Achievements
+
+Trivia
+
+Even though their Shade has two arms, the Hollow Knight is never shown with a second arm during the battle.
+ Pure Vessel, the Hollow Knight's prime form, clearly has both arms, suggesting that the Hollow Knight lost an arm after being Infected.
+The Hollow Knight, along with Pure Vessel, is the only boss whose title appears at the top-centre of the screen.
+Before the fight, there is a runic tablet near the bench that allowed the Hollow Knight the power to "know the state of the world" despite being bound in the Temple of the Black Egg.
+The Diving Flame Pillar attack has tendrils of darkness wrapped around each pillar, suggesting that the Hollow Knight is combining the power of the Void and the Infection.
+After the Knight absorbs the Infection from the Hollow Knight, a bright silhouette of the Radiance can be seen for a split second as the Hollow Knight lets out their final roar before dying.
+
+Due to the Pure Vessel having a silent scream, it seems that the roar heard from the Hollow Knight is from The Radiance trapped inside their body.
+This is reinforced by the dialogue from the Dreamers in the Resting Grounds: "“A call from beyond the Seals? By the Vessel, or by that captive light?”
+The Hollow Knight has cut Dream Nail dialogue:
+
+Names in Other Languages
+
+References

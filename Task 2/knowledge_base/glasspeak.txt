@@ -1,0 +1,53 @@
+# Glasspeak
+
+Glasspeak is an area in The Sealed Heir. It is a huge glittering mountain located east of Cinder Hamlet. Mines were carved into the peak to obtain the area's precious crystals.
+
+Description
+Glasspeak contains extensive tunnels throughout the mountain which were used to mine its crystals. The crystals are present across the entire area, with some tunnels having crystals lining the top and bottom of the cavern. Conveyor belts can be found in many rooms which transport the crystal shards.
+Multiple bugs here seem to have some sort of symbiotic relationship with the crystals, with the crystals having grown on the bugs.
+
+In the centre of Glasspeak is a Bench with the Crystal Guardian boss. Its second form, Enraged Guardian, is located above this room, which can only be accessed once the Monarch Wings are obtained. A Mask Shard can be found after this boss fight.
+A lift in the northwest part of Glasspeak connects the area to Cinder Hamlet. On the summit of the mountain stands a statue of The Dawn Presence which holds a Frostsilver. In the east part of the area are tunnels filled with old mining golems, one of which contains the Crystal Heart Ability.
+Further below this room is a Snail Shaman temple where the Descending Dark Spell can be obtained. A nearby chasm leads to the Quiet Barrows.
+
+History
+In The Belowrealm's prime, Glasspeak's mines supplied the kingdom's cities with a constant supply of crystals. The crystal ore contains energy, not as powerful as Vita but less lethal. Besides regular bug miners who mined the crystals with their claw-picks, creatures such as the Shardmites and Glimbacks were used to carry around carts and machines.
+
+When the Amber Blight took hold, many of the miners died and were subsequently reanimated. Their husks were imprinted with strong purpose, causing them to continue mining even after death.
+The crystals themselves have a strange power hidden within them. They glow in the darkness, and there is a bright point of searing heat inside each of them. The crystals can refract light and also emit a very soft singing sound.
+
+How to Access
+
+Glasspeak can be accessed from two rooms in the very east part of the Lost Junctions. One room has a toll gate leading to Glasspeak which can be opened for 50, but it requires the Lumafly Lantern to be able to interact with it. The other access point to Glasspeak contains a breakable floor which can be destroyed with Desolate Dive/Descending Dark.
+
+Area Features
+
+Sub-area: The Belowrealm's Crown
+
+The very summit of the mountain, The Belowrealm's Crown is covered with mysterious glyphs which emit a radiant light. The glyphs are written in an unknown language, with some of them depicting winged creatures.
+A statue of The Dawn Presence stands at the precipice, looming over the town of Cinder Hamlet. It contains a rare Frostsilver.
+The Belowrealm's Crown is accessible by using Monarch Wings. An alternative method uses the Mothwing Cloak and Mantis Claw and Blade-bounces off background objects, Crystal Hunters, and their projectiles.
+
+Sub-area: Crystallised Mound
+
+Crystallised Mound is an ancient abandoned temple found deep within Glasspeak which is older than the mines surrounding it. It was home of the Snail Shaman's fourth aunt who became encased in crystal after meditating too long within. Breaking the crystal she is trapped in grants the Descending Dark Spell.
+Entering this area requires Desolate Dive to break the floor. The Lumafly Lantern is recommended for the dark area right before the Mound. The Crystal Heart or the Monarch Wings is also required to cross the chasm leading to it.
+
+Gallery
+
+Trivia
+
+Using the Reverie Blade on the statue of The Dawn Presence on The Belowrealm's Crown yields the line:
+"...Remember... Light..."
+The name card for Crystallised Mound is misspelled, "Crystalised Mound".
+In early development, Glasspeak was part of the Lost Junctions, where it was known as the "Crystal Mines". Team Cherry added it because they thought it would be interesting to return to the Lost Junctions after some point, but still go to a thematically different part. The Crystal Mines eventually ended up broken off into an entirely new area, after which it was renamed to Glasspeak.
+
+Names in Other Languages
+
+The Belowrealm's Crown
+
+Crystallised Mound
+
+References
+
+Notes

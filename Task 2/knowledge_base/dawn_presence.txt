@@ -1,0 +1,62 @@
+# The Dawn Presence
+
+The Dawn Presence is the secret final boss of the Dream No More ending in The Sealed Heir. Absolute Dawn Presence is her perfect form.
+
+Background
+The Dawn Presence is a higher being of light similar to Essence, and as such, opposed to the Gloom, her ancient enemy. The Lantern Kin is born from her light and in return revered her.
+After The Ivory Regent arrived in The Belowrealm and expanded the minds of his new subjects, the Lantern Kin turned their backs on The Dawn Presence and worshipped him instead. In doing so, The Dawn Presence was almost entirely forgotten, yet traces of her memory remained, such as a statue on The Belowrealm's Crown. Her memory started spreading throughout the Kingdom, by then in its golden age. Soon, all of The Belowrealm began to dream of her appearing to them as a blazing light. These dreams could break the minds of bugs and eventually enslave their wills to her. However, the King and his subjects resisted her memory, which then started to manifest as the Amber Blight. With the Amber Blight, The Dawn Presence offered unity to bugs at the cost of a mind incapable of thought.
+The Ivory Regent attempted to stop the Amber Blight by sealing The Dawn Presence within a Vessel. These creatures, infused with the Gloom to be without a mind and without a will, were to be able to withstand The Dawn Presence's influence. The Sealed Heir was chosen, raised, and grown for that purpose. The Dawn Presence was sealed within them, and the Vessel was chained within the Obsidian Reliquary. However, the Vessel had attained impurities of mind. Because of this, The Dawn Presence was still able to invade the dreams of bugs. She ultimately wiped out the inhabitants of the Kingdom, whose King had vanished.
+Time passed, The Belowrealm turned into a myth while The Dawn Presence remained sealed. Her influence finally started to break out of The Sealed Heir. She reignited the Amber Blight, threatening again the land of The Belowrealm and prompting The Wanderer to return.
+
+In-game Events
+From her prison, The Dawn Presence, heart of the Amber Blight, plagues the dreams of bugs. She infects Myla, causing her to attack The Wanderer, and uses Lightseeds and Infected flies to reanimate the Broken Vessel and the Watcher Knights, respectively. After killing at least one Dreamer, or obtaining the Monarch Wings, the Amber Blight worsens in the Lost Junctions, turning it into the Infected Crossroads, and making its bugs more violent and dangerous.
+Her fate is linked to the end of The Wanderer's journey. By defeating The Sealed Heir, The Wanderer is able to seal The Dawn Presence within, taking the place of their sibling within the Black Egg. If The Wanderer uses the Reverie Blade on their sibling with the help of Silk Sentinel, they have the possibility to challenge The Dawn Presence herself. However, with the Gloom unified under The Wanderer's will, the battle takes a tragic turn for her. The Gloom itself slowly creeps in her dream, seeking to ensnare and consume The Dawn Presence. At the end of the fight, it finally catches up with and immobilises her. The Shade of The Sealed Heir takes advantage to expose her core, to which The Wanderer's own Shade deals the last blows. The Dawn Presence's Essence bursts out as the Gloom consumes her and vanishes from the Obsidian Reliquary, putting an end to the Amber Blight.
+
+Regardless of The Belowrealm's recent events, the Godseeker seeks to attune The Dawn Presence to Pantheon Sanctum, where her people can revere the forgotten being as their God of Gods. The Wanderer can summon her by defeating the Pure Vessel. With the Godseekers' attunement, she becomes the Absolute Dawn Presence, her perfect state. Unbeknownst to the Godseeker however, the Gloom was also lured within Pantheon Sanctum.
+If The Wanderer pushes through the Pantheon of The Belowrealm, they can challenge the Absolute Dawn Presence in Pantheon Sanctum in a similar fight as within her dream. However as The Dawn Presence is cornered by the Gloom, The Wanderer's Shade fuses with it. This time attuned by the Godseekers, they take an all-powerful form and lash repeatedly at The Dawn Presence's core, her Essence bursting out. She finally shatters, putting an end to her plague on The Belowrealm.
+
+Behaviour and Tactics
+
+Attacks
+
+Phase Breakdown
+
+Charm Sets
+
+To access The Dawn Presence, The Wanderer must have acquired Heart of Gloom and have used the Reverie Blade on The Sealed Heir when Silk Sentinel holds them down. The Dawn Presence does not count as a regular dream battle, so The Sealed Heir needs to be fought from the beginning on every death.
+In the first Phase of the fight, she levitates slightly above the floor. Only her body is vulnerable to attack, which requires jumping or ranged attacks. She often teleports around, making it even harder to get a good string of hits while avoiding her own ruthless attacks.
+The Dawn Presence does not deal contact damage; however, all of her attacks except summoning spikes deal two Masks of damage. Falling off the platform only deals one Mask of damage.
+The Dawn Presence has a wide variety of attacks, each with a variety of mitigations.
+
+Beam Burst: A beam never strikes in the same place consecutively (so burst 1 and 3 may be almost exact). The Dawn Presence does not move during this attack, and therefore spells like Howling Wraiths/The Chasm Shriek or Blade Arts are a viable option, given her large hitbox. Healing without Charms can be done throughout this attack (especially with lucky burst patterns) but healing is safest to start once the third burst pattern is known.
+Sword Burst: Everything said about the Beam Burst applies to the Sword Burst except in this case, there is only the one burst to consider. Thus, The Wanderer can begin healing just about as soon as the attack starts.
+Sword Rain: The Dawn Presence teleports during this attack so damaging her while dodging the swords is difficult. The Chasm Shriek is useful at the end of this attack, and Blade attacks allow for flexible and quick damage while The Dawn Presence is within reach. Healing without Charms is possible once the last set of swords is seen or throughout the attack if arrangement of swords allows for it.
+Sword Wall: The Dawn Presence teleports during this attack, so damaging her while dodging the swords can be difficult. The safest method is to use Blade attacks when The Wanderer is near The Dawn Presence. It is possible to use the Shade Cloak and dash through the swords, but it is not possible to dash through all of them, since the Shade Cloak has a cooldown. Healing without Charms is only viable if the wall patterns are forgiving or The Wanderer starts healing on the side of the arena opposite the wall's spawn. This is more forgiving in Phase 4 because the walls move slower.
+Wall of Light: This attack must be dodged either with a shadow dash or Descending Dark. The Dawn Presence teleports during this attack so quick damage is most viable. Healing without Charms is safest if The Wanderer gets through the wall quickly or starts healing when a wall spawns on the opposite side of the arena. This is more forgiving in Phase 4 because the wall moves slower.
+Orb: The Orb attack requires quick movements. It is best to try to bait Orbs into the floor or platforms to destroy them early, leaving more time to attack The Dawn Presence. Using the Shade Cloak to dash through a projectile destroys it, and can be useful if multiple projectiles are close to each other. There is no time to heal without Charms or getting lucky with the platforms in Phase 4.
+Spike Floor: The Dawn Presence spawns short spikes covering half of the floor. Unlike all other attacks used by The Dawn Presence, this attack deals only one Mask of damage. The spikes disappear for up to 5 seconds if struck by The Wanderer's body or hit with Descending Dark. The spikes almost immediately return in Phase 3.
+Beam: The Dawn Presence fires one beam of light, targeted at The Wanderer. This attack becomes more accurate the higher The Wanderer gets during Phase 5. It can be baited to fire and miss The Wanderer, since the attack is used at regular intervals.
+
+Reverie Blade Dialogue
+
+Location
+The Dawn Presence's fight can be accessed by using the Reverie Blade on The Sealed Heir in the Obsidian Reliquary.
+
+Gallery
+
+Achievements
+
+Trivia
+
+There is a statue of The Dawn Presence at the top of the map in The Belowrealm's Crown where a Frostsilver can be found. Dream Nailing this statue yields the lines:
+"...Remember... Light..."
+The Dawn Presence speaks in all caps, usually used during shouting or loud speaking.
+Through HUD manipulation, The Dawn Presence is shown to actually have 3000 health, though the "fight" portion of the battle ends when she reaches 1300 health, effectively requiring The Wanderer to only have to deal 1700 damage to win the fight.
+The only other boss to have a full-screen title card besides The Dawn Presence and Absolute Dawn Presence is Nightmare King Grimm.
+The Eternal Ordeal, although not a boss, has a similar title card.
+The Dawn Presence must be challenged to a battle the first time she is fought after loading a save profile. Her introduction is abridged after dying to her once, causing her to attack directly upon entering her arena. The introduction returns after reloading the save profile.
+According to the playtester Graig, The Dawn Presence was much harder prior to release. He described this earlier version as being a mix between Absolute Dawn Presence and the modded Any Dawn Presence.
+
+Names in Other Languages
+
+References

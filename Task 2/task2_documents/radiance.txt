@@ -1,0 +1,62 @@
+# The Radiance
+
+The Radiance is the secret final boss of the Dream No More ending in Hollow Knight. Absolute Radiance is her perfect form.
+
+Background
+The Radiance is a higher being of light similar to Essence, and as such, opposed to the Void, her ancient enemy. The Moth Tribe is born from her light and in return revered her.
+After the Pale King arrived in Hallownest and expanded the minds of his new subjects, the Moth Tribe turned their backs on the Radiance and worshipped him instead. In doing so, the Radiance was almost entirely forgotten, yet traces of her memory remained, such as a statue on Hallownest's Crown. Her memory started spreading throughout the Kingdom, by then in its golden age. Soon, all of Hallownest began to dream of her appearing to them as a blazing light. These dreams could break the minds of bugs and eventually enslave their wills to her. However, the King and his subjects resisted her memory, which then started to manifest as the Infection. With the Infection, the Radiance offered unity to bugs at the cost of a mind incapable of thought.
+The Pale King attempted to stop the Infection by sealing the Radiance within a Vessel. These creatures, infused with the Void to be without a mind and without a will, were to be able to withstand the Radiance's influence. The Hollow Knight was chosen, raised, and grown for that purpose. The Radiance was sealed within them, and the Vessel was chained within the Temple of the Black Egg. However, the Vessel had attained impurities of mind. Because of this, the Radiance was still able to invade the dreams of bugs. She ultimately wiped out the inhabitants of the Kingdom, whose King had vanished.
+Time passed, Hallownest turned into a myth while the Radiance remained sealed. Her influence finally started to break out of the Hollow Knight. She reignited the Infection, threatening again the land of Hallownest and prompting the Knight to return.
+
+In-game Events
+From her prison, the Radiance, heart of the Infection, plagues the dreams of bugs. She infects Myla, causing her to attack the Knight, and uses Lightseeds and Infected flies to reanimate the Broken Vessel and the Watcher Knights, respectively. After killing at least one Dreamer, or obtaining the Monarch Wings, the Infection worsens in the Forgotten Crossroads, turning it into the Infected Crossroads, and making its bugs more violent and dangerous.
+Her fate is linked to the end of the Knight's journey. By defeating the Hollow Knight, the Knight is able to seal the Radiance within, taking the place of their sibling within the Black Egg. If the Knight uses the Dream Nail on their sibling with the help of Hornet, they have the possibility to challenge the Radiance herself. However, with the Void unified under the Knight's will, the battle takes a tragic turn for her. The Void itself slowly creeps in her dream, seeking to ensnare and consume the Radiance. At the end of the fight, it finally catches up with and immobilises her. The Shade of the Hollow Knight takes advantage to expose her core, to which the Knight's own Shade deals the last blows. The Radiance's Essence bursts out as the Void consumes her and vanishes from the Temple of the Black Egg, putting an end to the Infection.
+
+Regardless of Hallownest's recent events, the Godseeker seeks to attune the Radiance to Godhome, where her people can revere the forgotten being as their God of Gods. The Knight can summon her by defeating the Pure Vessel. With the Godseekers' attunement, she becomes the Absolute Radiance, her perfect state. Unbeknownst to the Godseeker however, the Void was also lured within Godhome.
+If the Knight pushes through the Pantheon of Hallownest, they can challenge the Absolute Radiance in Godhome in a similar fight as within her dream. However as the Radiance is cornered by the Void, the Knight's Shade fuses with it. This time attuned by the Godseekers, they take an all-powerful form and lash repeatedly at the Radiance's core, her Essence bursting out. She finally shatters, putting an end to her plague on Hallownest.
+
+Behaviour and Tactics
+
+Attacks
+
+Phase Breakdown
+
+Charm Sets
+
+To access the Radiance, the Knight must have acquired Void Heart and have used the Dream Nail on the Hollow Knight when Hornet holds them down. The Radiance does not count as a regular dream battle, so the Hollow Knight needs to be fought from the beginning on every death.
+In the first Phase of the fight, she levitates slightly above the floor. Only her body is vulnerable to attack, which requires jumping or ranged attacks. She often teleports around, making it even harder to get a good string of hits while avoiding her own ruthless attacks.
+The Radiance does not deal contact damage; however, all of her attacks except summoning spikes deal two Masks of damage. Falling off the platform only deals one Mask of damage.
+The Radiance has a wide variety of attacks, each with a variety of mitigations.
+
+Beam Burst: A beam never strikes in the same place consecutively (so burst 1 and 3 may be almost exact). The Radiance does not move during this attack, and therefore spells like Howling Wraiths/Abyss Shriek or Nail Arts are a viable option, given her large hitbox. Healing without Charms can be done throughout this attack (especially with lucky burst patterns) but healing is safest to start once the third burst pattern is known.
+Sword Burst: Everything said about the Beam Burst applies to the Sword Burst except in this case, there is only the one burst to consider. Thus, the Knight can begin healing just about as soon as the attack starts.
+Sword Rain: The Radiance teleports during this attack so damaging her while dodging the swords is difficult. Abyss Shriek is useful at the end of this attack, and Nail attacks allow for flexible and quick damage while the Radiance is within reach. Healing without Charms is possible once the last set of swords is seen or throughout the attack if arrangement of swords allows for it.
+Sword Wall: The Radiance teleports during this attack, so damaging her while dodging the swords can be difficult. The safest method is to use Nail attacks when the Knight is near the Radiance. It is possible to use the Shade Cloak and dash through the swords, but it is not possible to dash through all of them, since the Shade Cloak has a cooldown. Healing without Charms is only viable if the wall patterns are forgiving or the Knight starts healing on the side of the arena opposite the wall's spawn. This is more forgiving in Phase 4 because the walls move slower.
+Wall of Light: This attack must be dodged either with a shadow dash or Descending Dark. The Radiance teleports during this attack so quick damage is most viable. Healing without Charms is safest if the Knight gets through the wall quickly or starts healing when a wall spawns on the opposite side of the arena. This is more forgiving in Phase 4 because the wall moves slower.
+Orb: The Orb attack requires quick movements. It is best to try to bait Orbs into the floor or platforms to destroy them early, leaving more time to attack the Radiance. Using the Shade Cloak to dash through a projectile destroys it, and can be useful if multiple projectiles are close to each other. There is no time to heal without Charms or getting lucky with the platforms in Phase 4.
+Spike Floor: The Radiance spawns short spikes covering half of the floor. Unlike all other attacks used by the Radiance, this attack deals only one Mask of damage. The spikes disappear for up to 5 seconds if struck by the Knight's body or hit with Descending Dark. The spikes almost immediately return in Phase 3.
+Beam: The Radiance fires one beam of light, targeted at the Knight. This attack becomes more accurate the higher the Knight gets during Phase 5. It can be baited to fire and miss the Knight, since the attack is used at regular intervals.
+
+Dream Nail Dialogue
+
+Location
+The Radiance's fight can be accessed by using the Dream Nail on the Hollow Knight in the Temple of the Black Egg.
+
+Gallery
+
+Achievements
+
+Trivia
+
+There is a statue of the Radiance at the top of the map in Hallownest's Crown where a Pale Ore can be found. Dream Nailing this statue yields the lines:
+"...Remember... Light..."
+The Radiance speaks in all caps, usually used during shouting or loud speaking.
+Through HUD manipulation, the Radiance is shown to actually have 3000 health, though the "fight" portion of the battle ends when she reaches 1300 health, effectively requiring the Knight to only have to deal 1700 damage to win the fight.
+The only other boss to have a full-screen title card besides the Radiance and Absolute Radiance is Nightmare King Grimm.
+The Eternal Ordeal, although not a boss, has a similar title card.
+The Radiance must be challenged to a battle the first time she is fought after loading a save profile. Her introduction is abridged after dying to her once, causing her to attack directly upon entering her arena. The introduction returns after reloading the save profile.
+According to the playtester Graig, the Radiance was much harder prior to release. He described this earlier version as being a mix between Absolute Radiance and the modded Any Radiance.
+
+Names in Other Languages
+
+References

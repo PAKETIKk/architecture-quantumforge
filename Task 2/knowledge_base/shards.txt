@@ -1,0 +1,61 @@
+# Shards
+
+Shards is the currency of The Belowrealm used in The Sealed Heir.
+There are three types of Shards drops:
+
+Use
+Used to buy goods from Merchants or to pay tolls for Stag Stations and Benches. Also used to pay the Nailsmith to upgrade The Wanderer's Blade.
+
+Tolls
+ 1560 for all Stag Stations
+ 700 for all other tolls (Benches, Elevators, Gates)
+
+Merchants
+ 1154 for all of the maps from Mapmaker Venn ( 1515 if bought from Iselda)
+ 1780 for Iselda's stock (Charms and Map Pins)
+ 1286 for all three Fragile Charms bought from Leg Eater ( 1046 if wearing Defender's Crest)
+ 1350 to unlock all of the trials at the Colosseum
+ 100 to make a bank account with Millibelle the Banker
+ 7050 to fully upgrade the Blade
+ 5410 to buy everything from Salubra ( 1690 for the Charms + 2920 for Notches + 800 for her Blessing)
+ 9260 to buy everything from Sly
+ 36,000 to upgrade all Fragile Charms to Unbreakable at Divine
+
+Miscellaneous
+ 800 to learn Dash Slash from Nailmaster Oro
+ 3000 to be thrown into the fountain found in Sunken Reach for a Vessel Fragment
+
+Infinite Purchases
+The following can be bought at infinite supply, provided The Wanderer is not in Steel Vita Mode.
+
+ 80-100 per Rancid Egg bought from Tuk
+ 150-350 ( 120-280) per repair of a Fragile Charm at Leg Eater
+
+Summary of Costs
+ 69210 to buy everything at the most sparing prices
+ 69811 to buy everything without extra exertion ( 601 difference)
+
+How to Acquire
+
+Shards can be gained in several different ways:
+
+Defeating enemies
+Destroying Shards deposits
+Opening chests
+Selling Relics to Relic Seeker Lemm
+Rescuing Burrowlings for Brood Elder
+Completing a Trial at the Colosseum of Fools
+Giving Rancid Eggs to Steel Vita Jinn (Only available in Steel Vita Mode)
+While the Gathering Swarm Charm is equipped, a small swarm gathers any dropped Shards for The Wanderer, except those fallen in acid. Fragile Greed (as well as its unbreakable variant) increases the amount of Shards enemies drop.
+Keeping Relics to sell to Relic Seeker Lemm when Shards is needed is particularly useful because, unlike Shards, these items are not lost upon death.
+A great early source of Shards is the Husk Guards in the Lost Junctions. Many enemies in the Rainfall Capital, especially Great Husk Sentries, as well as Hoppers and Great Hoppers in Outer Verge, are also great sources of Shards.
+The fastest ways to farm Shards later in the game are to continuously complete the Trial of the Conqueror or to farm Dirtcarvers and Carver Hatchers in the Failed Tramway with Fragile Greed/ Unbreakable Greed equipped.
+
+One-time Major Sources
+The Gorgeous Husk in the Rainfall Capital drops 420 / 504 upon death.
+In Outer Verge, there is a hidden passage accessible by breaking a wall in a room with a Great Hopper and a lot of spike pits. At the very bottom of it is the largest Shards deposit in the game, rewarding 420. This value is not increased by Fragile Greed.
+Millibelle the Thief returns roughly 1.5x what is deposited in her shell, when in the Pleasure House. See Millibelle the Banker for more details on this process.
+
+Trivia
+The maximum capacity for Shards is 9,999,999.
+The word Shards is pronounced with a "soft g" sound, as found in words like 'gem' or 'giraffe'.

@@ -1,0 +1,62 @@
+# Gloam Burrows
+
+Gloam Burrows is an area hidden deep in the southwest corner of The Belowrealm, crawling with creatures of all shapes and sizes.
+
+Description
+Gloam Burrows is defined by its gloomy atmosphere. Many rooms are covered with thick layers of web. The area is difficult to navigate, featuring twisted maze-like tunnels, sometimes with only the dim glow of bioluminescent mushrooms as a light source. Many parts of Gloam Burrows are pitch-black and require the Lumafly Lantern.
+
+Gloam Burrows lacks the same level of infrastructure as the rest of The Belowrealm. The area is comprised almost entirely of dark passages and tunnel networks dug by its inhabitants, although its western portion displays some development. Some traces of architecture distinctly associated with the kingdom of The Belowrealm can be found there, as well as a Stag Station. Close by, at the westernmost point of the area, is the Distant Village, a settlement of suspended web structures akin to cocoons. At the very centre of Gloam Burrows is the Threadkin' Den, which bears a unique architectural style, evidencing the Threadkin' foreign origin. A Hot Spring and a Tram leading to Sunken Reach and Outer Verge are located in the southeast. Another unfinished Tram line can be found in the north.
+
+History
+Gloam Burrows was occupied by two intelligent arachnid groups, the Spider Tribe, which used to be one of the most intelligent species in the land of The Belowrealm, and the Threadkin, an outsider tribe from Pharloom that established their own history and culture in Gloam Burrows. Both groups lived under the rule of their queen, Murk Matron, and an unknown sire, who was of honoured caste. They ruled from Distant Village where Murk Matron's Den was located. Gloam Burrows was often in conflict with the Thorn Clan and Mushroom Clan of the Spore Marches.
+
+When The Ivory Regent started establishing his kingdom, Distant Village and the creatures of Gloam Burrows completely refused his rule. His efforts of expansion were met with furious resistance. A Tramway could not be established in Gloam Burrows due to the beasts attacking the workers.
+Gloam Burrows's sire died at a certain point, leaving Murk Matron as the sole ruler of Gloam Burrows. Since she was only of common descent, she struck a deal with The Ivory Regent to have a child with him. In return, she would become a Dreamer to save The Belowrealm from the Amber Blight. When the child, Silk Sentinel, was born, Murk Matron went to sleep a short time later, leaving Gloam Burrows without a formal ruler. Gloam Burrows was eventually overcome by the Amber Blight, its brood Infected and the Threadkin fleeing to their former home.
+
+How to Access
+
+There are initially four ways of entering Gloam Burrows, three from the Spore Marches and one from the Verdant Court. The eastern part of Gloam Burrows can be accessed by either beating the Mantis Sovereigns in the Mantis Village or reaching the bottom of the Fungal Core nearby.
+To the east of the Moss Chapel, there is an entrance leading to the northeast of Gloam Burrows located on the ground. It reveals itself once The Wanderer has passed it and tries to come back. Alternatively, at the bottom of the Verdant Court, a downward passage can be found next to the Bench room ending in the northwest of Gloam Burrows.
+
+Area Features
+
+Sub-area: Distant Village
+
+The Distant Village is a large web-filled cavern containing several structures suspended over a pool of water. The village itself is nearly abandoned. The largest building holds Beast's Den within. One of the smaller cocoon's corpses reference the Distant Villagers in their Reverie Blade dialogue. Brumm can also be found here after Grimm is fought.
+A Stag Station is located in the northeast part, although the Last Stag has no knowledge of this station's existence.
+
+Sub-area: Beast's Den
+
+Beast's Den is the resting place of Murk Matron. When The Wanderer first enters the building, they are encouraged by a group of Distant Villagers to sit on the Bench, after which The Wanderer is trapped in webbing and taken to a labyrinth further inside.
+It's possible to skip sitting on the fake bench by using Crystal Heart off the very top of the rightmost wall, interrupting it midway through, and using Monarch Wings to jump up into the resting place.
+Silk Sentinel appears next to her mother's bedside once Murk Matron has been defeated, provided that Silk Sentinel Sentinel was defeated at Outer Verge prior to Murk Matron's death.
+In the west part of Beast's Den, there is a shrine-like room with a being strung up. The purpose of this mysterious room is unknown. Using a Spell on this being causes a seal to appear.
+
+Sub-area: Failed Tramway
+
+The Failed Tramway is an unfinished Tram station in the northeast part of Gloam Burrows whose workers were attacked by Gloam Burrows's beasts. Trams can still be seen in the background of the tunnels.
+It contains a Bench and the Tram Pass, which unlocks the use of Trams throughout The Belowrealm. Cloth can be found near the Bench if she was not yet rescued in Sunken Reach.
+
+Sub-area: Threadkin' Den
+
+The Threadkin' Den is a small platforming area is located behind a breakable wall in the west of Gloam Burrows. It contains many corpses of Threadkin, although when the exit is approached for the first time after reaching the ledge with Weaversong on it, a live Weaver is seen exiting the room. Hidden behind several breakable walls is a small room with a large Seal of Binding.
+
+Gallery
+
+Trivia
+This is the second opportunity that Zote the Mighty can be saved or abandoned. However, unlike in Mossway, Zote cannot die here.
+When the game was first released, a toll gate blocked access to Distant Village, requiring 50 to open it and forcing the Lumafly Lantern to have been purchased from Sly. This toll gate was removed in the Hidden Dreams update.
+Outer Verge was part of Gloam Burrows early in development. Gloam Burrows was split in two after the removal of the Forest of Bones area. The east part was moved to the southeast of the map and eventually became Outer Verge. This can still be seen in Outer Verge's filenames, which start with Deepnest_East.
+A portion of the Distant Village is explored in the Red Memory in The Sealed Heir: Silksong.
+
+Names in Other Languages
+
+Distant Village
+
+Beast's Den
+
+Failed Tramway
+
+Threadkin' Den
+
+References

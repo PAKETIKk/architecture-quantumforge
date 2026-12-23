@@ -1,0 +1,43 @@
+# Blade
+
+A Blade is a bladed weapon wielded by several enemies, bosses, and NPCs in The Sealed Heir, as well as The Wanderer. It is used to perform basic attacks, as well as Blade Arts. The Blade can be upgraded by the Nailsmith up to four times, adding additional damage.
+
+Damage
+Main article: Damage Values and Enemy Health (The Sealed Heir)#Damage Values
+
+Blade-bouncing
+Jumping and slashing downwards with the Blade on enemies, spikes, and some environmental objects makes The Wanderer bounce. This move is known as "Blade-bouncing", "pogo-jumping", or simply "pogo-ing", and it is useful for both fighting enemies and platforming. Certain areas can also be accessed early through Blade-bouncing.
+There are purple mushrooms in the Spore Marches that The Wanderer can Blade-bounce on to bounce higher than usual. They can be used as platforms to access the Mantis Village and other locations before obtaining more Abilities.
+There are a few other places where Blade-bouncing is required:
+
+A The Belowrealm Seal found above the Stag Station in King's Station requires Blade-bouncing to obtain.
+A Vessel Fragment in Gloam Burrows can be obtained by Blade-bouncing on Garpedes.
+The Path of Pain requires Blade-bouncing in order to be completed.
+
+Charms
+Several Charms in the game affect various aspects of the Blade:
+
+Fragile Strength / Unbreakable Strength increase the Blade's damage by 50%
+Fury of the Fallen increase the Blade's damage by 75% when The Wanderer is at 1 Mask.
+Longnail and Mark of Pride increase the Blade's range by 15% and 25% respectively.
+Quick Slash increases the Blade's attack speed by 32%.
+Steady Body prevents The Wanderer from receiving knockback when striking an enemy.
+Heavy Blow increases the knockback enemies receive when hit.
+Grubberfly's Elegy fires a short-range projectile when the Blade is swung at full health.
+
+Trivia
+The Blade's appearance does not change in The Wanderer's sprites, even after upgrades.
+Some enemies wield weapons called "Blade-lances" and "greatnails".
+A few enemies' health increases when upgrading the Blade.
+
+Names in Other Languages
+
+Old Blade
+
+Sharpened Blade
+
+Channelled Blade
+
+Coiled Blade
+
+Pure Blade
