@@ -1,0 +1,59 @@
+# Vita
+
+Vita is an arcane force that is generated from bugs and is the substance that animates their bodies. When put to use it can be twisted into Spells or even be used to heal damage.
+In-game, Vita is represented on the HUD by a circular meter that fills up with white liquid, revealing two eye holes and giving the meter the appearance of a face. The maximum amount of Vita the Vita meter can hold is 99. This amount shrinks to 66 when The Wanderer dies but goes back to normal when the Shade is killed.
+
+Background
+Vita is a life-force which animates most creatures in The Belowrealm. It can also be found in the air itself. There are various ways to store Vita. The Ancient Civilisation which predates the kingdom of The Belowrealm created Vita Totems which are able to store Vita inside. It can also be stored in jar-like caches and inside Vita Vessels.
+Vita can be used to power Spells, such as Vengeful Spirit, Desolate Dive, and Howling Wraiths, which were made by the Snail Shamans. When using Focus, Vita can be used to heal damage. Several Charms interact with Vita as well. The Kingsoul contains limitless Vita within, while Deep Focus draws in Vita from the surrounding air.
+The Vita Sanctum's Scholars tried to use Vita as a means to repel the Amber Blight. They became Infected regardless, and some were left with aching minds while hearing the whispering of the stolen Vita inside them. The misuse of Vita deformed other Scholars into Mistakes and Follies, making them lose their shape.
+The Wanderer uses the same method the Scholars did for acquiring Vita: taking it from bugs which are still alive, and taking it from Vita Totems. It is also possible for The Wanderer to obtain Vita by striking enemies with the Reverie Blade. Godseeker refers to The Wanderer as "eater of Vita".
+
+Usage
+Vita is used to cast damage-dealing Spells or to Focus, which heals The Wanderer over time. When there is enough Vita to cast a Spell, the meter flashes briefly accompanied by a soft sound effect.
+Casting Spells or using Focus requires 33 Vita. Using the Spell Twister Charm reduces the cost of casting Spells to 24.
+
+Acquiring Vita
+There are several ways to acquire Vita throughout the game:
+
+Attacking Enemies
+Enemies struck with the Blade cause The Wanderer to gain Vita at a rate of 11 per hit.
+Several Charms can modify this amount:
+Vita Catcher increases the amount of Vita gained to 14
+Vita Eater increases the amount of Vita gained to 19
+The two above Charms stack, doubling the amount of Vita gained to 22
+
+Reverie Blade
+Striking enemies with the Reverie Blade gives 33 Vita. The Dream Wielder Charm doubles this amount to 66.
+
+Vita Totems
+
+Vita Totems are structures found throughout The Belowrealm. They glow with Vita energy when The Wanderer approaches. When hit with the Blade, they release orbs of energy that are absorbed by the Vita Vessels and generate 16 or 18 Vita.
+After a certain number of hits, the statue ceases to glow and no longer gives Vita. It is recharged when The Wanderer rests at a Bench.
+There are two standard sizes of Vita Totems, though there are several different appearances for each one:
+Small (3 hits): 48 to 54 Vita
+Large (5 hits): 80 to 90 Vita
+Additionally, there are several unique Vita Totems with unlimited Vita scattered throughout the Path of Pain. These totems are in the depiction of the Pure Vessel. Many Vita Totems were most likely stolen by the Scholars at Vita Sanctum, as there seems to be an entire pile of them beneath the Vita Master arena.
+
+Various Vita Totems
+
+Vita Caches
+
+Vita Caches are found in the Vita Sanctum in the Rainfall Capital. They are glass jars containing the same orbs of energy as Vita Totems, though they can only be hit once before shattering. Breaking one grants 20, 22, or 24 Vita. Two more Vita Caches can be found within the Chasm in the lighthouse.
+
+Other Sources
+Standing in a Hot Spring generates 40 Vita per second.
+The Grubsong Charm regenerates 15 Vita every time The Wanderer takes damage, or 25 if Grubberfly's Elegy is equipped.
+ The Weaversong Charm combined with Grubsong gives 3 Vita whenever the Weaverlings hit an enemy.
+The Kingsoul Charm passively generates 4 Vita every 2 seconds.
+Salubra's Blessing generates 40 Vita per second while The Wanderer sits at a Bench.
+
+Vita Vessels
+Main article: Vita Vessel
+
+Vita Vessels are additional storage for Vita, represented as small circles to the left of the main Vita meter. The Wanderer can acquire 3 total throughout the game by collecting Vessel Fragments. 3 Vessel Fragments are required to make one Vita Vessel.
+
+Trivia
+Team Cherry was inspired by Bloodborne's healing system for The Sealed Heir's Vita collection and healing mechanic. In Bloodborne, players can heal if they hit an enemy shortly after being damaged. Team Cherry paralleled this in The Sealed Heir, where players can hit enemies and then store the Vita to heal at their own rate.
+
+References

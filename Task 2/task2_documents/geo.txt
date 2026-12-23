@@ -1,0 +1,61 @@
+# Geo
+
+Geo is the currency of Hallownest used in Hollow Knight.
+There are three types of Geo drops:
+
+Use
+Used to buy goods from Merchants or to pay tolls for Stag Stations and Benches. Also used to pay the Nailsmith to upgrade the Knight's Nail.
+
+Tolls
+ 1560 for all Stag Stations
+ 700 for all other tolls (Benches, Elevators, Gates)
+
+Merchants
+ 1154 for all of the maps from Cornifer ( 1515 if bought from Iselda)
+ 1780 for Iselda's stock (Charms and Map Pins)
+ 1286 for all three Fragile Charms bought from Leg Eater ( 1046 if wearing Defender's Crest)
+ 1350 to unlock all of the trials at the Colosseum
+ 100 to make a bank account with Millibelle the Banker
+ 7050 to fully upgrade the Nail
+ 5410 to buy everything from Salubra ( 1690 for the Charms + 2920 for Notches + 800 for her Blessing)
+ 9260 to buy everything from Sly
+ 36,000 to upgrade all Fragile Charms to Unbreakable at Divine
+
+Miscellaneous
+ 800 to learn Dash Slash from Nailmaster Oro
+ 3000 to be thrown into the fountain found in Ancient Basin for a Vessel Fragment
+
+Infinite Purchases
+The following can be bought at infinite supply, provided the Knight is not in Steel Soul Mode.
+
+ 80-100 per Rancid Egg bought from Tuk
+ 150-350 ( 120-280) per repair of a Fragile Charm at Leg Eater
+
+Summary of Costs
+ 69210 to buy everything at the most sparing prices
+ 69811 to buy everything without extra exertion ( 601 difference)
+
+How to Acquire
+
+Geo can be gained in several different ways:
+
+Defeating enemies
+Destroying Geo deposits
+Opening chests
+Selling Relics to Relic Seeker Lemm
+Rescuing Grubs for Grubfather
+Completing a Trial at the Colosseum of Fools
+Giving Rancid Eggs to Steel Soul Jinn (Only available in Steel Soul Mode)
+While the Gathering Swarm Charm is equipped, a small swarm gathers any dropped Geo for the Knight, except those fallen in acid. Fragile Greed (as well as its unbreakable variant) increases the amount of Geo enemies drop.
+Keeping Relics to sell to Relic Seeker Lemm when Geo is needed is particularly useful because, unlike Geo, these items are not lost upon death.
+A great early source of Geo is the Husk Guards in the Forgotten Crossroads. Many enemies in the City of Tears, especially Great Husk Sentries, as well as Hoppers and Great Hoppers in Kingdom's Edge, are also great sources of Geo.
+The fastest ways to farm Geo later in the game are to continuously complete the Trial of the Conqueror or to farm Dirtcarvers and Carver Hatchers in the Failed Tramway with Fragile Greed/ Unbreakable Greed equipped.
+
+One-time Major Sources
+The Gorgeous Husk in the City of Tears drops 420 / 504 upon death.
+In Kingdom's Edge, there is a hidden passage accessible by breaking a wall in a room with a Great Hopper and a lot of spike pits. At the very bottom of it is the largest Geo deposit in the game, rewarding 420. This value is not increased by Fragile Greed.
+Millibelle the Thief returns roughly 1.5x what is deposited in her shell, when in the Pleasure House. See Millibelle the Banker for more details on this process.
+
+Trivia
+The maximum capacity for Geo is 9,999,999.
+The word Geo is pronounced with a "soft g" sound, as found in words like 'gem' or 'giraffe'.

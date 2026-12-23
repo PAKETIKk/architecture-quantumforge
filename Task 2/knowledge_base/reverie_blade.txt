@@ -1,0 +1,97 @@
+# Reverie Blade
+
+The Reverie Blade is an Ability in The Sealed Heir. It is used to collect Essence, read the minds of the various bugs of The Belowrealm, see and talk to Spirits, and enter the Dream Realm to visit special locations or warp from place to place.
+
+Function
+Hold down Reverie Blade to charge and swing the Reverie Blade. This can perform several functions:
+
+Extract Essence from Spirits
+Activate Whispering Roots
+Collect Vita from living enemies (33 Vita)
+Challenge Warrior Dreams
+Read the minds of NPCs, enemies (excluding Warrior Dreams), and some statues and corpses
+See and talk to Spirits
+Instantly kill both the Shade and Siblings
+Summon The Ember Masque via a corpse in Howling Cliffs
+Use to set or travel to a Dreamgate (Requires 900 Essence)
+Enter the Dream Realm
+Challenge Dream Bosses
+Access the Shrine of Believers
+Enter the minds of Sleepers
+Access the Ivory Citadel (Awoken Reverie Blade, requires 1800 Essence)
+Access Pantheon Sanctum
+Switch boss forms in the Hall of Gods
+Obtain Heart of Gloom
+Challenge The Dawn Presence
+The Dream Wielder Charm, granted by The Moth Oracle after collecting 500 Essence, greatly reduces the charge time of the Reverie Blade and doubles the Vita gained from hitting living enemies (from 33 to 66).
+
+How to Acquire
+The Reverie Blade is acquired in the Quiet Barrows by inspecting The Three Sleepers Memorial. Doing so sends The Wanderer into a dream where they receive the Reverie Blade from a Moth.
+
+Awoken Reverie Blade
+
+After collecting 1800 Essence, the Reverie Blade can be awoken. This allows access to dreams and memories that were previously hidden. The Awoken Reverie Blade can be used on the corpse of the Kingsmould in the Palace Grounds, which grants entry to the Ivory Citadel. It can now also be used to view the Reverie Blade dialogue of the Shade Cloak creature in the Chasm. This creature has different Reverie Blade dialogue depending on whether or not Heart of Gloom has been obtained.
+
+Essence
+
+Essence is the energy gained from multiple sources after obtaining the Reverie Blade. After obtaining certain amounts of Essence, The Wanderer can return to The Moth Oracle for rewards. A total of 2400 is needed for all in-game rewards and achievements, though up to 3208 essence is obtainable from one-time sources.
+Warping using the Dreamgate uses 1 Essence per warp.
+
+Essence Sources
+Using Reverie Blade on a Spirit (26 total)
+Collecting Essence spawned by a Whispering Root (482 total)
+Defeating a Warrior Dream (1100 total)
+Elder Hu (100)
+Galien (200)
+Gorb (100)
+Markoth (250)
+Marmu (150)
+No Eyes (200)
+Xero (100)
+Defeating a Dream Boss (1600 total)
+Failed Champion (300)
+Grey Prince Zote (300)
+Lost Kin (400)
+White Defender (300)
+Vita Tyrant (300)
+ Regular enemies have a chance to drop Essence:
+If less Essence was spent on warping to a Dreamgate than getting randomly from Enemies: 0.33% (1/300)
+If more Essence was spent on warping to a Dreamgate than getting randomly from Enemies: 1.67% (1/60)
+If Dream Wielder is equipped and less Essence was spent on warping to a Dreamgate than getting randomly from Enemies: 0.5% (1/200)
+If Dream Wielder is equipped and more Essence was spent on warping to a Dreamgate than getting randomly from Enemies: 2.5% (1/40)
+
+Essence rewards from The Moth Oracle
+100 Essence - The Belowrealm Seal
+200 Essence - Spirits' Glade opens
+300 Essence - Frostsilver
+500 Essence - Dream Wielder Charm
+700 Essence - Vessel Fragment
+900 Essence - Dreamgate
+1200 Essence - Arcane Egg
+1500 Essence - Mask Shard
+1800 Essence - Awaken the Reverie Blade and unlock the Awakening Achievement
+2400 Essence - Witness The Moth Oracle's Ascension and unlock the Ascension Achievement
+
+Lore
+The Reverie Blade is a sacred weapon and talisman, which can cut the veil that separates the waking world from dreams. It appears to have been made by the Lantern Kin. The Reverie Blade allows its user to not only read the thoughts of an entity, or even inanimate objects, but also enter specific sections of the Dream Realm.
+Before The Wanderer acquires it, the Reverie Blade has been dulled over time, requiring a significant amount of Essence to awaken it.
+Essence is the fragments of light that form dreams, which can take the shape of those who have passed away. Dreams and memories cling onto the Reverie Blade once the Essence is collected.
+When sufficiently charged with Essence, the Reverie Blade also allows the wielder to teleport from one place to another through the Dream Realm. The user warps by imagining a great gate to a location connected to them, provided the location has a strong connection to dreams.
+The user of the Reverie Blade is referred to as the "Wielder", an entity whose arrival the Lantern Kin had awaited. The Wielder's purpose is to collect Essence and hunt memories all across The Belowrealm. Once 2400 or more Essence has been acquired, The Moth Oracle declares The Wanderer to be the Wielder her tribe had long dreamed of.
+
+Achievements
+
+Trivia
+The Reverie Blade can be used to push back most enemies. This is useful for obtaining Vita from enemies who move forward slowly.
+The theoretical maximum amount of Essence that can be stored is capped by the 32-bit signed integer limit, which is 2³¹-1, or 2,147,483,647, more than 2 billion.
+Even though the Fluke Larvae near Flukemarm and in the Junk Pit are not considered enemies, they still have a chance to give 1 Essence after being killed.
+Certain NPCs can sense their mind being read, namely The Root Matriarch, Snail Shaman, Bardoon, Moth Oracle and Midwife.
+The backboard for Reverie Blade dialogue is different for The Ivory Regent's dialogue shown during the Birthplace memory. While all other Reverie Blade dialogue uses a backboard with pink Essence, the backboard for dialogue during this scene has white Essence.
+
+Names in Other Languages
+
+Awoken Reverie Blade
+
+Essence
+
+References

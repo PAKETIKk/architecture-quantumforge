@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+logmiddleware
+sentence-transformers
+torch
+faiss-cpu
+numpy
+openai

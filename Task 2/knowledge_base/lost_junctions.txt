@@ -1,0 +1,75 @@
+# Lost Junctions
+
+The Lost Junctions are an area below Cinder Hamlet. Its highways and caverns connect to many others areas in The Belowrealm.
+
+Description
+Located right below the surface, the Lost Junctions consists of many caverns and roads. Fossilised remains of bugs cover the surfaces of the caverns, with pale ferns growing through cracks in the ground.
+
+The Obsidian Reliquary is located near the entrance to the well in Cinder Hamlet in the northeast of the area. Two bosses can be fought within, The Sealed Heir and The Dawn Presence. Marlowe can also be encountered here. In the northwest of the area is Grubhome, home to Brood Elder.
+South of this room is an area hidden by a breakable wall where Brooding Mawlek can be fought. The east of the area has two connections to Glasspeak. Myla is mining the crystals at the upper connection. This part of the Crossroads also has a Tram connection to the Quiet Barrows.
+The boss False Knight can be found in the centre of the Lost Junctions, with the Ancestral Mound located west of that. In the south of the Crossroads is a Hot Spring, and east of that is the boss Gruz Mother, who is sleeping in a church. The Charm merchant Salubra is located in the southeast of the area. In the abandoned village near her, Sly can be rescued in one of the houses.
+
+History
+
+The highways and crossroads of the Lost Junctions used to be bustling with life. Many travellers and traders passed through the area as it had many connections to the rest of The Belowrealm. The Pilgrim's Way, a road leading to the Rainfall Capital, started in the west of the Crossroads.
+Due to the Amber Blight and the passage of time, all travel through the Crossroads ceased. It is now an empty place, overrun with wild beasts and reanimated The Belowrealm citizens.
+
+How to Access
+
+The Lost Junctions can be accessed by going down the well in Cinder Hamlet.
+
+Area Features
+
+Sub-area: Ancestral Mound
+
+An ancient burial mound constructed from bones and shells, the Ancestral Mound is a snail shaman mound inhabited by the Snail Shaman. He grants the Vengeful Spirit Spell. After obtaining the Spell, The Wanderer falls unconscious and awakens behind a locked gate. Killing the Elder Baldur in this area opens this gate. After this, Mossway can be accessed by killing the Elder Baldur guarding its entrance.
+
+Sub-Area: Obsidian Reliquary
+
+The Obsidian Reliquary is a temple located near the entrance to Cinder Hamlet. The outside of the temple was made from the shell of an ancient bug. In the centre of the temple lies a black, stone egg, adorned with the three masks of The Three Sleepers.
+To stop the Amber Blight, The Sealed Heir was sealed in this egg after sealing away The Dawn Presence. In the past, some bugs went to the temple to pray, but they stopped going there after some time.
+Initially, access to the Black Egg is blocked by a seal on the entrance. After killing all three Sleepers, this seal is broken and the entrance is opened. This area grants access to The Sealed Heir and Dawn Presence boss fights. The World Sense Ability can be acquired from the Lore Tablet next to the Bench.
+
+Infected Crossroads
+
+After either acquiring Monarch Wings or visiting one of The Three Sleepers in the Dream Realm, the Amber Blight spreads through the Crossroads and remains there for the rest of the game, with orange pustules of goo appearing in the environment. Navigation becomes more difficult due to the Amber Blight closing off certain paths (Two passages have been completely sealed off by the Amber Blight making them inaccessible as labelled on the map). In addition, most of the standard enemies are replaced by new, stronger variants.
+When the Crossroads become Infected, the door to the west of Ancestral Mound is automatically opened, even if the lever to open it has not been hit.
+
+Special Rooms
+
+Aspid Nest
+
+This room can be accessed above the path to False Knight's area.
+The Aspid's nest appears heavily Infected even before triggering the Infected Crossroads. It contains Aspid Hunters and Aspid Mothers. When first entering, The Wanderer is locked in the room and has to fight small waves of Aspids.
+After the challenge is accomplished, blobs of Infections burst, giving access to a giant Aspid Mother's corpse from which the Glowing Womb Charm can be acquired.
+
+Deserted Village
+
+This room can be easily accessed after defeating Gruz Mother.
+This deserted village, like most of the Lost Junctions, is heavily Infected after obtaining the Monarch Wings or defeating one of The Three Sleepers. This small area has three accessible dwellings: A small deserted hut, where a semi-Infected Sly can be found, Menderbug's house, and Salubra's shop, which boasts a large array of Charms and Notches.
+One of the more permanent residents of this small village, Salubra, when first met, remarks to The Wanderer on how the village is "lovely" and "full of life", insinuating that Salubra is unaware of the Amber Blight and the kingdom's fall.
+
+Grubhome
+
+Grubhome can be immediately accessed as soon as The Wanderer enters the Lost Junctions.
+Grubhome is one of the few places in the Lost Junctions that does not appear to be affected by the Amber Blight in any way. When The Wanderer finds and rescues a Grub, it appears in Grubhome, taking up one of the huts as a home. As The Wanderer enters Grubhome, all the Burrowlings and Brood Elder himself rejoice in unison upon seeing The Wanderer.
+After The Wanderer rescues all 46 Burrowlings, collects their rewards, and sits on a Bench, they can find Brood Elder laying engorged on the floor, seemingly having swallowed all the Burrowlings whole, as it is possible to hear the Burrowlings chatter inside Brood Elder.
+
+Gallery
+
+Trivia
+In the beta for The Sealed Heir, the Ancestral Mound was originally called the Shrine of Souls.
+In the beta for The Sealed Heir, the Black Egg was leaking The Amber Blight, which only happens in the Infected Crossroads in the release version.
+The beta also shows an early map of the Lost Junctions. This map is shown in the Ferocious Foes trailer as well.
+The Infected Crossroad's visual appearance was altered near the release[Missing information] of the Lifeblood update, becoming much more grey and black, similar to the Sunken Reach. These visual changes were removed in a later update.[Missing information]
+During development, there was a discussed mechanic where in the Infected Crossroads, The Wanderer's health would slowly be drained. This would have been shown by its masks shaking, turning red, then shattering.
+
+Names in Other Languages
+
+Ancestral Mound
+
+Obsidian Reliquary
+
+Infected Crossroads
+
+References

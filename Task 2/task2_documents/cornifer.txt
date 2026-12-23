@@ -1,0 +1,45 @@
+# Cornifer
+
+Cornifer is an NPC in Hollow Knight. He is a cartographer and is working on mapping the entirety of Hallownest.
+
+Background
+When Cornifer was first hatched, he wandered off right away, leaving his siblings and his mother behind. He eventually married Iselda and later moved to Dirtmouth with her as soon as he could.
+
+In-game Events
+Cornifer is first encountered at the bottom of the Forgotten Crossroads, where he sells Maps and advises the Knight to visit his wife Iselda's shop up in Dirtmouth. Her shop is unlocked when Cornifer has been listened to or when the False Knight has been defeated or skipped by leaving the battle.
+Cornifer can be found in every zone he sells a map for. Scattered papers on the ground lead to his location, and his humming can be heard from across the room. The only location where he does not hum is in the Deepnest, where he is visibly afraid for his life and does not want to give his location away to the beasts. Upon listening to him within the Ancient Basin after buying a map for that area, he states that he doesn't want to worry his wife, Iselda, and should head back up to the shop soon after a short rest.
+Once all maps are bought, or once all his maps are available in the Dirtmouth shop, he can be found in the map shop, sleeping in a loft bed.
+
+Maps
+
+He leaves after the Knight has progressed enough in the area, meets him at a different location, or has defeated all three Dreamers, after which he leaves every area. He leaves a letter for the Knight stating that his map can be purchased from Iselda in Dirtmouth:
+
+"Sorry I missed you! If you're feeling lost, why not pop up to our store in Dirtmouth and purchase a map of this area? Available now for an excellent price! - Cornifer"
+He cannot be met in the Resting Grounds and always leaves this letter in the Stag Station of the Resting Grounds instead. Cornifer also never leaves a letter in Deepnest.
+
+Dialogue
+
+Locations
+Cornifer can be found in nearly every area, selling his maps. He permanently moves to Dirtmouth after every map is bought or once all maps are available in Iselda's shop.
+
+Gallery
+
+Achievements
+
+Trivia
+
+Cornifer was designed by William Pellen.
+Cornifer cannot be Dream Nailed when encountered in Deepnest.
+Cornifer can be found in two different locations within Deepnest, depending on which entrance the Knight enters from.
+He has a unique greeting dialogue if he is listened to for the first time in Deepnest.
+Cornifer's name does not appear on the bottom of the screen, not even in subsequent encounters, unless he is listened to again after buying a map. After listening again, he introduces himself, and his name appears in all future encounters.
+Likely due to a coding oversight, Cornifer's name never appears if interacting with him for the first time in Deepnest, despite the fact that he introduces himself.
+Iselda refers to Cornifer with the personal nickname of "Corny".
+Earlier in development, Cornifer did not leave a letter behind and did not hum. This was changed following feedback by the playtester Graig.
+When sold by Cornifer, the maps cost 75% of the price that Iselda sells them for. Following this pattern, if it were possible to purchase the Resting Grounds map from Cornifer, it would cost 56.
+
+Names in Other Languages
+
+Notes
+
+References

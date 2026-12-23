@@ -1,0 +1,62 @@
+# Silk Sentinel (The Sealed Heir)
+
+Silk Sentinel is the mysterious princess-protector of The Belowrealm's ruins, a major character in The Sealed Heir and the protagonist of The Sealed Heir: Silksong. She wields a needle and thread with deadly prowess. As a boss, Silk Sentinel appears in two forms, Silk Sentinel Protector in Mossway and Silk Sentinel Sentinel in Outer Verge. She must be defeated twice to unlock her Journal entry, but this can be either by defeating both forms or by defeating her Protector form once in Mossway and once in Pantheon Sanctum.
+
+Background
+Silk Sentinel is the daughter of The Ivory Regent and Murk Matron, the queen of Gloam Burrows. Her birth was the result of a bargain for her mother to become a Dreamer, and as such, she spent only a short time with Murk Matron. Her shared father with The Wanderer and the rest of the Vessels makes them siblings.
+
+Raised in Gloam Burrows, Silk Sentinel survived the Amber Blight and the fall of the kingdom. She wanders its ruins, chasing off travellers who would seek to desecrate them, but also protecting the sealing of the Black Egg. She also guards the Cast-Off Shell in the Outer Verge which can grant the Regent's Sigil, the key to the Chasm. In her duties, she encountered Marlowe in the Howling Cliffs at his arrival in The Belowrealm. She attempted to fight him but was repelled by the mask of Tide Archivist he wears on his head. Silk Sentinel leaves him be after recognising the mask, knowing that he was called upon, despite him not knowing it.
+Like Marlowe and The Wanderer, she sensed the awakening of the Amber Blight and started wandering The Belowrealm in search of answers. In The Sealed Heir, she works to stop the impending doom looming on The Belowrealm.
+
+In-game Events
+Silk Sentinel appears at first as a wandering and recurring antagonist to The Wanderer. As their journey progresses, her involvement influences their quest in The Belowrealm.
+
+The Protector
+
+Silk Sentinel is first encountered at the entrance to Mossway, where she observes The Wanderer before moving away. She is quickly seen two more times dashing away from them throughout the overgrown Pilgrim's Way. The Wanderer finally catches up with her at the standing stones marking the entrance to the Lake of Unn, standing by the body of another Vessel. Relating The Wanderer's quest to the awakening of the Amber Blight, she denies them to pursue any further. They clash, and when defeated, Silk Sentinel flees without a word.
+Silk Sentinel reappears briefly before the end of the Pilgrim's Way in the Spore Marches, going in the direction of the Rainfall Capital. She, later on, catches up with The Wanderer at the Fountain Square in the middle of the drenched capital. Finally understanding the truth behind their origin and their quest, she encourages them to learn of The Belowrealm's sacrifice. She then asks them before leaving to find her at the Cast-Off Shell if, knowing the truth, The Wanderer would still want to take part in The Belowrealm's perpetuation. This encounter does not occur if The Wanderer has defeated a Dreamer or visited either of the rooms just outside the Markoth and Silk Sentinel Sentinel boss fights.
+
+The Sentinel
+
+At Outer Verge, Silk Sentinel wishes to test The Wanderer's resolve in one more battle before entrusting them with The Belowrealm's future. Upon her defeat at the top of her strength, she allows The Wanderer to have the Regent's Sigil burned onto their shell. She believes they would still continue their quest even after learning the truth of their conception at the bottom of the Chasm. Her trust compels her to save The Wanderer caught in the collapse of the Cast-Off Shell, trapped under piles of white ash. She leaves again without saying a word after saving them.
+
+If The Wanderer defeated Silk Sentinel at Outer Verge before facing Murk Matron in Gloam Burrows, Silk Sentinel appears next to them as they regain consciousness. Unlike her other appearances, she allows herself a respite to mourn the passing of her mother. She also expresses regrets that in order to repay her debt to her mother and perpetuate The Belowrealm, she had to let The Wanderer end her existence.
+If The Wanderer has not encountered Silk Sentinel in Gloam Burrows, she also appears at the top of the Chasm after they successfully acquire the Shade Cloak and safely return. She now believes that since The Wanderer ascended the Chasm unscathed, they have a choice in their journey: to prolong The Belowrealm's stasis, or to face the heart of the Amber Blight instead.
+
+The Sibling
+
+After The Wanderer acquires the Heart of Gloom and faces all three Sleepers, Silk Sentinel waits for them at the Obsidian Reliquary in the Lost Junctions. She is impressed by their feat of both breaking the seals and accepting the Gloom within themself, casting them as an exceptional being. Once the Black Egg is opened, she tells The Wanderer she cannot follow them inside as the egg, built to sustain Vessels, would drain her were she to join. She, however, promises to aid as best as she can if the moment presents itself.
+She fulfils her promise once The Sealed Heir has been nearly defeated. She breaks open their shell with her needle, allowing The Wanderer a way to use the Reverie Blade on their sibling and reach the heart of the Amber Blight.
+
+Pantheon Sanctum
+Silk Sentinel can be fought in both her forms in the Pantheons of Pantheon Sanctum. Like a few other beings partaking in the ritual of the Godseeker, she is conscious of her mind being invaded and her dream battle shared with The Wanderer.
+
+Endings
+Silk Sentinel's fate depends on The Wanderer's actions. If The Wanderer never acquires the Heart of Gloom and seals The Dawn Presence by themself, she does not get involved at the end of their journey. If they continue to fight The Sealed Heir or fail to enter their mind despite her aid, Silk Sentinel is knocked unconscious and sealed within the Black Egg along with her sibling.
+
+If The Wanderer successfully enters the mind of The Sealed Heir and defeats The Dawn Presence, the Black Egg disappears, leaving behind Silk Sentinel and her needle, along with the cracked shell of her sibling.
+Alternatively, if The Wanderer completes instead the ritual of the Godseeker and defeats the Absolute Dawn Presence, she witnesses the disappearance of the Amber Blight's tendrils outside the Black Egg. Startled by the sudden appearance of The Sealed Heir coming out of their prison, she readies herself for battle.
+
+Dialogue
+
+Locations
+Silk Sentinel can be found in several locations across The Belowrealm. However, she may not appear in some due to events within the game.
+
+Gallery
+
+Achievements
+
+Trivia
+Silk Sentinel was revealed in one of the Kickstarter updates:
+"Quick with her deadly needle, relentless in battle, Silk Sentinel is exploring The Belowrealm to find the answer to a riddle that has plagued her. She has so far resisted the Amber Blight, but will still cut you down if you stand in her path."
+"You may catch glimpses of Silk Sentinel during your exploration of The Belowrealm, although she always seems to be one or two steps ahead of you. If you do manage to catch up with her, be wary! Her needle can cut a bug down from thirty yards."
+Team Cherry explained in a Reddit comment that an unused concept for Silk Sentinel had her be the "Child of Three Queens": born to Murk Matron, raised by The Root Matriarch and trained under and named by Hive Queen Vespa. They cannot confirm so far if that aspect of her story is still canon.
+This was officially canonised in The Sealed Heir: Silksong.
+When questioned about which species Silk Sentinel is, Team Cherry explained that she is either a spider, related to spiders, or spiderlike.
+In The Sealed Heir: Silksong, Silk Sentinel's lineage is described as half Wyrm and half Weaver.
+Silk Sentinel's needle was made especially for her, and not many other bugs are skillful enough to wield it.
+On The Sealed Heir: Silksong's steam page, Silk Sentinel is called a "Princess Knight".
+
+Names in Other Languages
+
+References

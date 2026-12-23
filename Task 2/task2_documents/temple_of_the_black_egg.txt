@@ -1,0 +1,75 @@
+# Forgotten Crossroads
+
+The Forgotten Crossroads are an area below Dirtmouth. Its highways and caverns connect to many others areas in Hallownest.
+
+Description
+Located right below the surface, the Forgotten Crossroads consists of many caverns and roads. Fossilised remains of bugs cover the surfaces of the caverns, with pale ferns growing through cracks in the ground.
+
+The Temple of the Black Egg is located near the entrance to the well in Dirtmouth in the northeast of the area. Two bosses can be fought within, the Hollow Knight and the Radiance. Quirrel can also be encountered here. In the northwest of the area is Grubhome, home to Grubfather.
+South of this room is an area hidden by a breakable wall where Brooding Mawlek can be fought. The east of the area has two connections to Crystal Peak. Myla is mining the crystals at the upper connection. This part of the Crossroads also has a Tram connection to the Resting Grounds.
+The boss False Knight can be found in the centre of the Forgotten Crossroads, with the Ancestral Mound located west of that. In the south of the Crossroads is a Hot Spring, and east of that is the boss Gruz Mother, who is sleeping in a church. The Charm merchant Salubra is located in the southeast of the area. In the abandoned village near her, Sly can be rescued in one of the houses.
+
+History
+
+The highways and crossroads of the Forgotten Crossroads used to be bustling with life. Many travellers and traders passed through the area as it had many connections to the rest of Hallownest. The Pilgrim's Way, a road leading to the City of Tears, started in the west of the Crossroads.
+Due to the Infection and the passage of time, all travel through the Crossroads ceased. It is now an empty place, overrun with wild beasts and reanimated Hallownest citizens.
+
+How to Access
+
+The Forgotten Crossroads can be accessed by going down the well in Dirtmouth.
+
+Area Features
+
+Sub-area: Ancestral Mound
+
+An ancient burial mound constructed from bones and shells, the Ancestral Mound is a snail shaman mound inhabited by the Snail Shaman. He grants the Vengeful Spirit Spell. After obtaining the Spell, the Knight falls unconscious and awakens behind a locked gate. Killing the Elder Baldur in this area opens this gate. After this, Greenpath can be accessed by killing the Elder Baldur guarding its entrance.
+
+Sub-Area: Temple of the Black Egg
+
+The Temple of the Black Egg is a temple located near the entrance to Dirtmouth. The outside of the temple was made from the shell of an ancient bug. In the centre of the temple lies a black, stone egg, adorned with the three masks of the Dreamers.
+To stop the Infection, the Hollow Knight was sealed in this egg after sealing away the Radiance. In the past, some bugs went to the temple to pray, but they stopped going there after some time.
+Initially, access to the Black Egg is blocked by a seal on the entrance. After killing all three Dreamers, this seal is broken and the entrance is opened. This area grants access to the Hollow Knight and Radiance boss fights. The World Sense Ability can be acquired from the Lore Tablet next to the Bench.
+
+Infected Crossroads
+
+After either acquiring Monarch Wings or visiting one of the Dreamers in the Dream Realm, the Infection spreads through the Crossroads and remains there for the rest of the game, with orange pustules of goo appearing in the environment. Navigation becomes more difficult due to the Infection closing off certain paths (Two passages have been completely sealed off by the Infection making them inaccessible as labelled on the map). In addition, most of the standard enemies are replaced by new, stronger variants.
+When the Crossroads become Infected, the door to the west of Ancestral Mound is automatically opened, even if the lever to open it has not been hit.
+
+Special Rooms
+
+Aspid Nest
+
+This room can be accessed above the path to False Knight's area.
+The Aspid's nest appears heavily Infected even before triggering the Infected Crossroads. It contains Aspid Hunters and Aspid Mothers. When first entering, the Knight is locked in the room and has to fight small waves of Aspids.
+After the challenge is accomplished, blobs of Infections burst, giving access to a giant Aspid Mother's corpse from which the Glowing Womb Charm can be acquired.
+
+Deserted Village
+
+This room can be easily accessed after defeating Gruz Mother.
+This deserted village, like most of the Forgotten Crossroads, is heavily Infected after obtaining the Monarch Wings or defeating one of the Dreamers. This small area has three accessible dwellings: A small deserted hut, where a semi-Infected Sly can be found, Menderbug's house, and Salubra's shop, which boasts a large array of Charms and Notches.
+One of the more permanent residents of this small village, Salubra, when first met, remarks to the Knight on how the village is "lovely" and "full of life", insinuating that Salubra is unaware of the Infection and the kingdom's fall.
+
+Grubhome
+
+Grubhome can be immediately accessed as soon as the Knight enters the Forgotten Crossroads.
+Grubhome is one of the few places in the Forgotten Crossroads that does not appear to be affected by the Infection in any way. When the Knight finds and rescues a Grub, it appears in Grubhome, taking up one of the huts as a home. As the Knight enters Grubhome, all the Grubs and Grubfather himself rejoice in unison upon seeing the Knight.
+After the Knight rescues all 46 Grubs, collects their rewards, and sits on a Bench, they can find Grubfather laying engorged on the floor, seemingly having swallowed all the Grubs whole, as it is possible to hear the Grubs chatter inside Grubfather.
+
+Gallery
+
+Trivia
+In the beta for Hollow Knight, the Ancestral Mound was originally called the Shrine of Souls.
+In the beta for Hollow Knight, the Black Egg was leaking Infection, which only happens in the Infected Crossroads in the release version.
+The beta also shows an early map of the Forgotten Crossroads. This map is shown in the Ferocious Foes trailer as well.
+The Infected Crossroad's visual appearance was altered near the release[Missing information] of the Lifeblood update, becoming much more grey and black, similar to the Ancient Basin. These visual changes were removed in a later update.[Missing information]
+During development, there was a discussed mechanic where in the Infected Crossroads, the Knight's health would slowly be drained. This would have been shown by its masks shaking, turning red, then shattering.
+
+Names in Other Languages
+
+Ancestral Mound
+
+Temple of the Black Egg
+
+Infected Crossroads
+
+References

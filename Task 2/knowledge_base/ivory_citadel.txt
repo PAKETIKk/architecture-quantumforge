@@ -1,0 +1,79 @@
+# Ivory Citadel
+
+The Ivory Citadel is an area in the Dream Realm. It used to be the palace of The Ivory Regent but now primarily contains platforming challenges.
+
+Description
+The Ivory Citadel mainly consists of white and light grey architecture. The rooms contain large, tall windows which let in light from the outside. The palace is covered in white-grey leaves, roots, and ferns. Flying creatures can be seen flying away in certain areas. Besides these features, the palace is covered in buzz-saws, thorns, and spikes.
+
+The entrance to the Ivory Citadel opens after defeating the Kingsmould that guards it. After entering the palace, another Kingsmould needs to be defeated and a switch needs to be activated to gain access to the atrium of the area. This atrium contains a bench and has two hallways leading to linear areas which each have a switch at the end. Activating both of these switches opens the lift at the top of the atrium. This grants access to the upper palace. The atrium also contains an exit out of the Ivory Citadel.
+
+The northern part of the Ivory Citadel is fairly linear and eventually leads to the throne room where The Ivory Regent's corpse is sitting on his throne. Hitting him and making him fall off drops his half of the Kingsoul Charm. Once The Ivory Regent has fallen off the throne, The Wanderer can sit on the throne and a short music box tune starts playing. Picking up the half of the Kingsoul makes The Wanderer wake up outside the palace. This also prevents The Wanderer from sitting on the throne, locking the interaction forever and causing The Ivory Regent's corpse to vanish.
+The area's only sub-area, the Path of Pain, can be opened by destroying a breakable wall in the room above the lift leading to the upper part of the Ivory Citadel. Completing the Path of Pain grants the Seal of Binding entry in the Hunter's Journal. After completing it this sub-area cannot be entered again.
+
+History
+
+Originally located in the Palace Grounds in Sunken Reach, the Ivory Citadel was where The Ivory Regent ruled over The Belowrealm. Royal Retainers were servants of the King who served in the palace, and the Kingsmoulds were guards of the palace made by The Ivory Regent with Gloom in his workshop. The Sealed Heir was raised in the Ivory Citadel before being sealed in the Obsidian Reliquary.
+After the Amber Blight returned and The Belowrealm fell to ruin, The Ivory Regent went into hiding. The Ivory Citadel vanished from its location in Sunken Reach, and it seems The Ivory Regent somehow took the palace with him when he fled.
+
+How to Access
+
+The Ivory Citadel can be accessed by using the Awoken Reverie Blade on the corpse of the Kingsmould in the Palace Grounds in Sunken Reach. The Monarch Wings are required to reach the Palace Grounds. After getting half of the Kingsoul Charm and waking up outside, the Ivory Citadel can be entered again by simply using the Reverie Blade on the corpse.
+
+Area Features
+
+Tips
+The Ivory Citadel contains sets of difficult platforming sections, therefore it is advised to use a good combination of Charms:
+
+Hiveblood: Allows The Wanderer to wait between attempts at platforming to avoid losing health.
+Deep Focus + Grubsong: Allows healing with The Wanderer's Vita slowly decreasing (losing 3 Vita each time 2 points of damage is received and healed - two hits gives 30 Vita which gets healed for 33 Vita). Adding Grubberfly's Elegy gives The Wanderer an unlimited supply of Vita for healing (gaining 17 Vita each time 2 points of damage is received and healed - its interaction with Grubsong increases the return to 50 Vita for two hits).
+Longnail/Mark of Pride: Provide a bigger window for The Wanderer to Blade-bounce on spikes, saws, or Wingmoulds, though they make some narrow horizontal platforming challenges difficult.
+Quick Slash: Allows The Wanderer to spam the downward strike lots of times without worrying about missing the timing.
+Dashmaster: Allows The Wanderer to easily complete one section in which you fall between sets of retracting spikes.
+Sharp Shadow: While this could help to reach platforms from a further distance, it may become troublesome since many obstacles are built with regular dashing range in mind.
+Any health-boosting Charm like Fragile Heart/ Unbreakable Heart or Lifeblood Core also helps with survivability.
+
+Sub-area: Path Of Pain
+
+The Path of Pain is a secret, extra-challenging section of the Ivory Citadel. It is hidden behind a breakable wall (the pathway opens despite being invisible) at the beginning of the first buzz-saw room on the second floor, above the atrium room.
+Completing this area unlocks a special cutscene depicting The Ivory Regent and a younger version of The Sealed Heir, alongside a Journal Entry for the Seal of Binding. After the challenge is completed, the Path of Pain becomes inaccessible.
+The Path of Pain is made up of several sections each separated by an infinitely usable Vita Totem depicting The Sealed Heir. Platforming here is very difficult and requires excessive aerial and wall movement, as well as requiring the Blade to be swung towards most of the mobile hazards to gain height. There are many buzz-saws, spikes, and small wall sections, alongside thorns on the sides of most sections.
+After the final platforming section, The Wanderer falls down a pit into a room surrounded by thorns on the walls. In this room are two Kingsmoulds which The Wanderer must defeat in order to finally reach the end of the challenge.
+When the Path of Pain is completed, The Wanderer wakes up directly outside it. The Path of Pain cannot be entered again as the wall cannot be broken.
+
+Tips
+
+The Vita Totems in this area grant an endless supply of Vita to The Wanderer, allowing for complete healing after each section. However, as not every section has a Vita Totem, it is still useful to have Charms that improve survivability.
+As all of the difficult challenges without a Vita Totem are to reach the switch inside the path, survival-boosting Charms are no longer needed after the switch has been hit.
+All of the Charms that are useful for the main Ivory Citadel are still useful in the Path of Pain, except for Dashmaster as it is very easy to accidentally down-dash due to the amount of time DOWN is held to Blade-bounce on saws.
+While an active hinderance for much of the rest of the path, the extra horizontal and vertical forgiveness Mark of Pride offers can render the extremely punishing final room much more consistent.
+It is recommended to defeat the Kingsmoulds at the end with Desolate Dive/Descending Dark, as using these Spells makes The Wanderer immune to damage for several frames. Having the Shaman Stone and Spell Twister Charms equipped can help to deal more damage and consume less Vita respectively.
+
+Secret rooms
+The Ivory Citadel contains three secret rooms in the upper part of the area which explain more of the game's lore.
+
+The Ivory Regent's workshop
+The Ivory Regent had a workshop where he made the Wingmoulds and Kingsmoulds with Gloom. This workshop can be accessed near the end of the Ivory Citadel by falling down at a certain point after using the Crystal Heart. The workshop contains a Lore Tablet and a mould that can be Dream Nailed, giving the text: "...SERVE...". Exiting this area drops The Wanderer back to the place where Crystal Heart was first used. It is possible to double jump back into the exit in order to enter the workshop.
+
+Root Matriarch's room
+Right before taking the lift up to the throne room, there is a room on the east side of the lift with a breakable floor and a Vita Totem. Using Desolate Dive/Descending Dark on this floor opens up a room with a chair and a structure in front of the chair. The chair has a dark imprint that looks like a smaller version of The Root Matriarch's head. A music box version of the Shade's theme also plays here.
+
+Throne room Lore Tablet
+East of the throne room in the very north part of the palace is a breakable wall. Breaking this wall leads to a lore tablet which provides more information on The Ivory Regent.
+
+Gallery
+
+Trivia
+It is possible to sit on the throne after knocking The Ivory Regent's corpse off. A version of the main theme, the Royal The Sealed Heir theme, plays while sitting on it. Charms can be switched while on the throne, but masks do not heal until a Charm is changed.
+After returning to the throne room, it is no longer possible to sit on the throne.
+It was originally impossible to return to the Ivory Citadel after picking up the White Fragment. This was changed in The Ember Masque update which added the Path of Pain.
+The Hunter's Journal entries for the Royal Retainers, Wingmoulds, and Kingsmoulds are still automatically completed upon leaving the palace.
+When returning to the throne room, The Ivory Regent's corpse has disappeared from the ground. This is due to his corpse being an entity corpse, meaning that it despawns after leaving the room like any other enemy's corpse.
+A portion of the Ivory Citadel is explored in the Red Memory in The Sealed Heir: Silksong.
+
+Names in Other Languages
+
+Path of Pain
+
+References
+
+Notes

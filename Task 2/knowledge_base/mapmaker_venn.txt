@@ -1,0 +1,45 @@
+# Mapmaker Venn
+
+Mapmaker Venn is an NPC in The Sealed Heir. He is a cartographer and is working on mapping the entirety of The Belowrealm.
+
+Background
+When Mapmaker Venn was first hatched, he wandered off right away, leaving his siblings and his mother behind. He eventually married Iselda and later moved to Cinder Hamlet with her as soon as he could.
+
+In-game Events
+Mapmaker Venn is first encountered at the bottom of the Lost Junctions, where he sells Maps and advises The Wanderer to visit his wife Iselda's shop up in Cinder Hamlet. Her shop is unlocked when Mapmaker Venn has been listened to or when the False Knight has been defeated or skipped by leaving the battle.
+Mapmaker Venn can be found in every zone he sells a map for. Scattered papers on the ground lead to his location, and his humming can be heard from across the room. The only location where he does not hum is in the Gloam Burrows, where he is visibly afraid for his life and does not want to give his location away to the beasts. Upon listening to him within the Sunken Reach after buying a map for that area, he states that he doesn't want to worry his wife, Iselda, and should head back up to the shop soon after a short rest.
+Once all maps are bought, or once all his maps are available in the Cinder Hamlet shop, he can be found in the map shop, sleeping in a loft bed.
+
+Maps
+
+He leaves after The Wanderer has progressed enough in the area, meets him at a different location, or has defeated all three Sleepers, after which he leaves every area. He leaves a letter for The Wanderer stating that his map can be purchased from Iselda in Cinder Hamlet:
+
+"Sorry I missed you! If you're feeling lost, why not pop up to our store in Cinder Hamlet and purchase a map of this area? Available now for an excellent price! - Mapmaker Venn"
+He cannot be met in the Quiet Barrows and always leaves this letter in the Stag Station of the Quiet Barrows instead. Mapmaker Venn also never leaves a letter in Gloam Burrows.
+
+Dialogue
+
+Locations
+Mapmaker Venn can be found in nearly every area, selling his maps. He permanently moves to Cinder Hamlet after every map is bought or once all maps are available in Iselda's shop.
+
+Gallery
+
+Achievements
+
+Trivia
+
+Mapmaker Venn was designed by William Pellen.
+Mapmaker Venn cannot be Dream Nailed when encountered in Gloam Burrows.
+Mapmaker Venn can be found in two different locations within Gloam Burrows, depending on which entrance The Wanderer enters from.
+He has a unique greeting dialogue if he is listened to for the first time in Gloam Burrows.
+Mapmaker Venn's name does not appear on the bottom of the screen, not even in subsequent encounters, unless he is listened to again after buying a map. After listening again, he introduces himself, and his name appears in all future encounters.
+Likely due to a coding oversight, Mapmaker Venn's name never appears if interacting with him for the first time in Gloam Burrows, despite the fact that he introduces himself.
+Iselda refers to Mapmaker Venn with the personal nickname of "Corny".
+Earlier in development, Mapmaker Venn did not leave a letter behind and did not hum. This was changed following feedback by the playtester Graig.
+When sold by Mapmaker Venn, the maps cost 75% of the price that Iselda sells them for. Following this pattern, if it were possible to purchase the Quiet Barrows map from Mapmaker Venn, it would cost 56.
+
+Names in Other Languages
+
+Notes
+
+References

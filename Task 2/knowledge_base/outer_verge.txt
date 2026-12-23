@@ -1,0 +1,41 @@
+# Outer Verge
+
+Outer Verge is the easternmost area of The Belowrealm, located next to the Rainfall Capital. Its desolate cliffs are pummelled by a constant white ash-fall.
+
+Description
+
+The cliff range of Outer Verge is characterised by its tall canyons and ash that blankets the caverns. There is little vegetation except for large white roots that protrude from the walls and colourless plants that grow on numerous surfaces. The rest of the cavern walls consist of rocks and fossilised shells.
+The central part of the area contains the largest cliff from which the corpses of warriors from the Colosseum of Fools are thrown down. At the bottom of this cliff lies a pit of acid. East of this area the Warrior Dream Markoth can be found, hidden behind a Shade Gate. Nailmaster Oro is located south-east of him. He sells the Dash Slash Blade Art. A breakable floor next to the training dummy to the right of Oro's home leads to the Quick Slash Charm and the largest Shards deposit in The Belowrealm, as well as a Lore Tablet that can only be read while wearing the Spore Shroom charm.
+Silk Sentinel is fought near the Cast-Off Shell in the very east of Outer Verge. The Regent's Sigil can be found in this sub-area. Bardoon is located in the north part of the area near the central cliff. Further north is the entrance to the Colosseum of Fools. In the south-west is the entrance to the Hive and access to a Tram.
+
+History
+
+Outer Verge is the area where The Ivory Regent arrived as a large Wyrm before the kingdom was founded. He shed his shell in the east part of Outer Verge and transformed into his smaller form. His decaying corpse became responsible for the ash falling on Outer Verge, which is actually moult. Once the kingdom was established and the Rainfall Capital was built, the city inhabitants seemed hesitant to built further into Outer Verge, apparently kept at bay by something.
+At some point the Colosseum of Fools was set up in the carved-out corpse of an ancient bug which died on one of the cliffs. It drew warriors from all corners to compete in its arena.
+
+How to Access
+
+The area can be accessed in two different ways. The first way is by using the entrance in King's Station in the Rainfall Capital. The ruined Stagway at the very bottom of this station contains water which can be swum in to reach a hidden area. This eventually leads to the central cliff of Outer Verge. The other way is by taking the Tram from either Gloam Burrows or Sunken Reach and going upwards to reach a breakable wall which leads to the bottom of the central cliff.
+
+Area Features
+
+Sub-area: Cast-Off Shell
+
+The Cast-Off Shell is the decaying shell of The Ivory Regent's Wyrm form. It is the source of the perpetual ash blanketing Outer Verge. Silk Sentinel can be fought here, guarding access to the Regent's Sigil. This brand can be found at the end of the Wyrm's carcass inside a pale, broken egg. After obtaining the Regent's Sigil the Cast-Off Shell is permanently sealed off and cannot be accessed again.
+
+Special Rooms
+
+Giant Shards Deposit
+
+Near the Nailmaster's Hut is the entrance to a downward passage that goes far beyond the Outer Verge. The chasm crosses three environments that respectively take traits from the Outer Verge, the Lost Junctions and then finally Sunken Reach, but is only occupied by three lone Hoppers. At the bottom is the largest Shards deposit to be found in The Belowrealm, containing 420. Hidden midway in the Outer Verge area is a small room overgrown with mushrooms and hinted at by spores. It contains a single Lore Tablet which hints at the Passing of the Age quest, though it can only be read while the Spore Shroom charm is equipped.
+
+Gallery
+
+Trivia
+Early in development, Outer Verge was part of Gloam Burrows. Gloam Burrows was split in two after the removal of the Forest of Bones area. The east part was moved to the bottom right of the map and eventually became Outer Verge. This can still be seen in Outer Verge's file names, which start with "Deepnest_East".
+
+Names in Other Languages
+
+Cast-Off Shell
+
+References

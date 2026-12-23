@@ -1,0 +1,86 @@
+# The Sealed Heir
+
+The Sealed Heir is a main boss in The Sealed Heir. They are the final boss of the endings The Sealed Heir and Sealed Siblings. They are central to The Wanderer's journey and the story of The Belowrealm. The Pure Vessel is their stronger, uninfected form.
+
+Background
+The Sealed Heir is the Vessel chosen by The Ivory Regent to seal away The Dawn Presence and save The Belowrealm from the Amber Blight. Like their siblings, they are the child of the King and Queen of The Belowrealm, birthed in the Chasm to be infused with the power of the Gloom. As such, they are genderless. This birth condition was also supposed to leave them without a mind, will, and voice, to prevent The Dawn Presence from influencing them. However, their purity was misjudged, tarnished by an idea instilled, possibly a bond with The Ivory Regent who raised them and whom The Sealed Heir was very close to.
+
+Regardless of their impurity, The Sealed Heir was trained and raised, eventually becoming a fully grown Vessel. The Dawn Presence was sealed within them, and they were chained within the Obsidian Reliquary where they were expected to contain the Amber Blight for eternity. However, because of the aforementioned impurities, The Dawn Presence could still exert influence. It ultimately resulted in the resurgence of the Amber Blight and the Kingdom falling into ruin.
+Over time, The Sealed Heir disappeared from the fallen Kingdom's memory. Only the Memorial in the middle of the Rainfall Capital testifies of their sacrifice to save The Belowrealm.
+
+After some time, The Dawn Presence's power broke out of The Sealed Heir, cracking their shell and fully Infecting them. This event was the catalyst that brought The Wanderer back to The Belowrealm. The Wanderer can free and fight The Sealed Heir after killing the three Sleepers who sealed the Black Egg's entrance.
+
+In-game Events
+
+The fate of The Sealed Heir is linked to the end of The Wanderer's journey. By killing The Sealed Heir, The Wanderer takes their place in sealing The Dawn Presence. By instead using the Awoken Reverie Blade on them with the help of Silk Sentinel, The Wanderer can defeat The Dawn Presence. At the end of this fight, The Sealed Heir's Shade appears and opens up a weak point on her head, allowing The Wanderer to land the finishing blows. The two siblings then return to the Gloom together.
+
+The Sealed Heir is also inherently part of the Godseeker's ritual. She seeks to attune The Dawn Presence to Pantheon Sanctum through The Sealed Heir. In doing so, she summons the Pure Vessel instead, their uninfected form. Once The Wanderer defeats the Pure Vessel in the Pantheon of The Wanderer, The Dawn Presence reaches Pantheon Sanctum.
+
+After The Wanderer defeats Absolute Dawn Presence at the peak of the Pantheon of The Belowrealm, the Amber Blight vanishes from The Belowrealm. The Sealed Heir can then be seen walking out of the Black Egg, freed from the Amber Blight. They are met outside by a startled Silk Sentinel.
+
+Behaviour and Tactics
+
+The Sealed Heir emits a roar at the beginning of the fight, and at the start of each Phase of the fight.
+
+Phase 1
+These are the base attacks that The Sealed Heir starts with. They are expanded on in the next 2 Phases.
+
+Triple Slash: The Sealed Heir swings their Blade 3 times. Each swing of their Blade moves The Sealed Heir forward, covering about 25% of the arena in total. The swings are so wide that they can damage The Wanderer even if they are behind The Sealed Heir.
+Lunge: The Sealed Heir lunges along the ground with their Blade pointed towards The Wanderer. This lunge covers about 50% of the arena.
+Parry: The Sealed Heir takes up a defensive stance with their Blade. If The Wanderer damages them after their Blade shines, they take no damage from the hit and instead respond with a riposte. The riposte has a huge arc and sizeable range because The Sealed Heir slides forward rapidly when they swing. The parry lasts 0.75 seconds.
+
+Phase 2
+After reaching 750 HP, The Sealed Heir gains these attacks in addition to the attacks of Phase 1. The Sealed Heir attacks and moves more frequently.
+
+Diving Flame Pillar: The Sealed Heir either jumps or teleports into the air and then slams straight down with their Blade, causing columns of Infected fire to shoot up from the ground. No matter which method they choose, The Sealed Heir attempts to slam down where The Wanderer was at the beginning of the attack. This attack deals two Masks of damage.
+Barrage: The Sealed Heir launches multiple blobs of The Amber Blight towards The Wanderer from beneath their cloak. The blobs are fired in arcs at multiple angles, starting low and working up. This attack covers about 75% of the arena. The Sealed Heir launches 9 or 10 blobs in total. This attack does not track The Wanderer; the blobs always follow the same arcs.
+
+Phase 3
+After reaching 400 HP, The Sealed Heir gains these attacks in addition to the attacks from the previous Phases. However, they lose the Lunge and Triple Slash attacks (except for immediately after teleporting). The Sealed Heir attacks and moves less frequently and cannot be staggered after this Phase starts.
+
+Outbreak: The Sealed Heir hovers in the air and shoots blobs of The Amber Blight everywhere. The Sealed Heir is always in the centre of the arena for this attack. They remain in the air for about 6.5 seconds. The blobs travel along three primary paths: an arc going left, an arc going right, and a third going down. Blobs burst from The Sealed Heir for 5-6 seconds.
+Bouncing Balloon: The Sealed Heir floats around the arena and bounces up and down 2-5 times. This attack tracks The Wanderer's position and always aims for The Wanderer, specifically during the slam.
+Self Stab: The Sealed Heir stands in place and stabs their Blade through their chest multiple times. During this move, all damage dealt to The Sealed Heir is reduced to 1, regardless of Blade level.
+
+Phase 4
+After reaching 0 HP, The Sealed Heir heals for 250 HP only if the fight is continued. Depending on The Wanderer's progress, the fight is interrupted by Silk Sentinel, allowing The Wanderer to access their mind with the Reverie Blade and fight The Dawn Presence, otherwise, the fight continues as normal.
+During the fourth Phase of the battle, The Sealed Heir loses all other attacks except the Bouncing Balloon and Self Stab attacks and gains one new attack.
+
+Deterioration: The Sealed Heir attempts to swing their Blade once and then falls to their knees. Essentially, The Sealed Heir is attempting a Triple Slash attack but as soon as the first slash happens, they fall over without moving forward at all.
+
+Upon breaking the seals on the Obsidian Reliquary by destroying the three Sleepers, The Wanderer is allowed entrance in order to fight this boss. To begin the fight, The Wanderer must break the four chains holding The Sealed Heir.
+The Sealed Heir fight has 4 Phases. Each Phase is marked by The Sealed Heir standing still, turning their head skyward and roaring. This roar stuns The Wanderer. The fight changes with each Phase.
+In Phase 1, The Sealed Heir has three attacks: Triple Slash, Lunge, and Parry. The attacks come regularly. The Sealed Heir back dashes, teleports, and leaps around the arena between attacks.
+In Phase 2 of the fight, The Sealed Heir gains two more attacks (Barrage and Diving Flame Pillar) and The Sealed Heir moves and attacks with greater frequency.
+In Phase 3, The Sealed Heir begins stabbing themself. The Sealed Heir gains two more attacks (Outbreak and Bouncing Balloon) but they also slow down: rarely leaping or teleporting and their attacks come less often.
+In Phase 4, The Sealed Heir can barely move. They can no longer teleport or leap and can hardly swing their Blade. Only three attacks are used in the phase: the Bouncing Balloon, Self Stab, and Deterioration.
+The main weakness of The Sealed Heir is that they are vulnerable to attacks from above. During a Lunge or Triple Slash, jump above their head and Blade-bounce a few times while they finish the attack. If they parry your attack, shadow dash through their riposte.
+There are safe zones amongst the blobs during the Barrage and Outbreak attacks so pay attention and move into safe zones. Dashing can often overshoot a safe zone, so walking is usually the safer option.
+During the Bouncing Balloon attack, The Sealed Heir attempts to home in on The Wanderer. They have trouble tracking if The Wanderer constantly changes direction. Dodge the first slam, then dash under them when they rise for a new slam, then reverse again after they come down and repeat.
+During the Diving Flame Pillar attack, the pillars briefly charge on the floor before erupting, showing where it is safe to stand. When The Sealed Heir jumps and readies their Blade, start looking for a safe zone immediately after dodging the downward strike.
+The Sealed Heir's teleport usually positions them far away from The Wanderer, so using Vengeful Spirit/Shade Vita during this time is useful to get hits in before they charge another attack. Moving too far from The Sealed Heir makes it more likely they will teleport close to The Wanderer, so be careful when running away to heal.
+Depending on The Wanderer's progress, one of two endings plays out after the fight. After the ending, The Wanderer respawns at the Bench inside the Obsidian Reliquary. The Sealed Heir can be Dream Nailed at the start of Phase 4 if The Wanderer has Heart of Gloom, initiating the fight with The Dawn Presence.
+
+Location
+The Sealed Heir is located in the Obsidian Reliquary which can be opened after all three Sleepers have been killed.
+
+Gallery
+
+Achievements
+
+Trivia
+
+Even though their Shade has two arms, The Sealed Heir is never shown with a second arm during the battle.
+ Pure Vessel, The Sealed Heir's prime form, clearly has both arms, suggesting that The Sealed Heir lost an arm after being Infected.
+The Sealed Heir, along with Pure Vessel, is the only boss whose title appears at the top-centre of the screen.
+Before the fight, there is a runic tablet near the bench that allowed The Sealed Heir the power to "know the state of the world" despite being bound in the Obsidian Reliquary.
+The Diving Flame Pillar attack has tendrils of darkness wrapped around each pillar, suggesting that The Sealed Heir is combining the power of the Gloom and the Amber Blight.
+After The Wanderer absorbs the Amber Blight from The Sealed Heir, a bright silhouette of The Dawn Presence can be seen for a split second as The Sealed Heir lets out their final roar before dying.
+
+Due to the Pure Vessel having a silent scream, it seems that the roar heard from The Sealed Heir is from The Dawn Presence trapped inside their body.
+This is reinforced by the dialogue from The Three Sleepers in the Quiet Barrows: "“A call from beyond the Seals? By the Vessel, or by that captive light?”
+The Sealed Heir has cut Reverie Blade dialogue:
+
+Names in Other Languages
+
+References
